@@ -61,7 +61,7 @@ for d,co,tm,code in [((2026,12,14),"甲骨文","盘后","orcl"),((2027,1,14),"�
 
 # ===== 市场预期数据（每日更新此处；uid -> (标题后缀, 预期说明, 来源)）=====
 EXP_DATE="2026-11-03"
-EXP_NEW="2026-12-03"
+EXP_NEW="2026-12-04"
 # uid -> last expectation refresh date (overrides EXP_DATE/EXP_NEW when present)
 EXP_UPDATED={
 "er-aapl-20261102@investing":"2026-11-04",
@@ -98,8 +98,9 @@ EXP_UPDATED={
 "nfp-20261204@investing":"2026-12-03",
 "cpi-20261210@investing":"2026-12-03",
 "claims-20261125@investing":"2026-11-26",
+"claims-20261203@investing":"2026-12-04",
 "ismm-20261201@investing":"2026-12-02",
-"isms-20261203@investing":"2026-12-01",
+"isms-20261203@investing":"2026-12-04",
 "pce-20261223@investing":"2026-12-03",
 "gdp-20261223@investing":"2026-11-26",
 }
@@ -140,12 +141,13 @@ EXP={
 "nfp-20261204@investing":('（共识约+9.0万/失业率4.1%/时薪环比+0.3%、同比+3.0%）', '街市共识维持：11月非农新增约+9.0万，失业率4.1%，平均时薪环比+0.3%、同比+3.0%（前值环比+0.4%、同比+3.1%）。来源一致：gov.house经济日历（12/3查阅）、CNBC/道琼斯（12/3）、TD Economics/Bloomberg 11/27周表、FactSet（经BTCC转引）均为+9.0万/4.1%；时薪共识仍为环比+0.3%、同比+3.0%。gov.house模型预测新增约+9.3万（80%区间-1.5万至+20.2万）。芝加哥联储劳动力市场实时预测（11/24发布的advance估计）失业率中位数4.16%（16–84分位4.02%–4.30%）尚未更新。12/2公布的ADP私营就业11月新增7.6万，低于共识8.0万，但高于10月修订后的6.7万。10月BLS实际为新增+16.5万、失业率4.1%、时薪环比+0.4%/同比+3.1%。12/4 08:30 ET公布', 'gov.house经济日历、CNBC、TD Economics/Bloomberg、FactSet、ADP新闻稿、Chicago Fed Labor Market Indicators 11/24、BLS 2026-12-03查'),
 "cpi-20261210@investing":('（共识同比约3.9%/核心环比约+0.2%，Nowcast环比约-0.06%/同比约3.73%）', '街市共识维持（gov.house经济日历，12/3查阅）：11月CPI同比约3.9%、核心同比约2.7%，核心环比约+0.2%（前值+0.3%）。克利夫兰联储Nowcast（12/2更新，每个工作日约10:00 ET；12/3上午更新尚未发布）：11月CPI环比-0.06%、核心+0.21%，同比3.73%、核心同比2.87%。2026年四季度年化：CPI 4.11%、核心CPI 3.40%、PCE 3.88%、核心PCE 3.54%。较本日历12/01记录（Nowcast 11/30：CPI环比约0.00%/同比3.79，四季度CPI 4.28%、PCE 3.98%）相比，11月CPI环比与同比以及四季度CPI、PCE季率均下修，核心月度与核心季率不变。gov.house模型预测11月CPI同比约4.1%（80%区间3.8%–4.4%），高于街市共识与Nowcast。12/10 08:30 ET公布', 'gov.house经济日历、Cleveland Fed Inflation Nowcasting 12/02 2026-12-03查'),
 "claims-20261125@investing":("（实际18.9万；预期20.0万）","已公布（11/25 08:30 ET，USDL 26-1732-NAT）：截至11/21当周初请季调18.9万，较前值下修后的20.2万减少1.3万，低于预期约20.0万（华尔街日报/道琼斯调查中位数20.0万，Myfxbook亦列20.0万）。前值由20.3万下修1,000至20.2万。四周均值19.6万（前值下修250至19.75万，原报19.775万）。续请（截至11/14当周，投保失业人数）169.7万，较前值上修后的179.2万减少9.5万；前值由176.3万上修2.9万至179.2万。投保失业率1.1%，较前值上修后的1.2%下降0.1个百分点（前值由1.1%上修至1.2%）。续请四周均值172.475万。下一期恢复常规周四，12/3 08:30 ET公布（覆盖截至11/28当周）。","DOL官网（USDL 26-1732-NAT）2026-11-25、华尔街日报/道琼斯、Myfxbook"),
+"claims-20261203@investing":("（实际18.1万；预期19.3万）","已公布（12/3 08:30 ET，USDL 26-1749-NAT）：截至11/28当周初请季调18.1万，较前值上修后的19.1万减少1万，低于预期约19.3万（CME Econoday为19.3万，区间19.0–19.8万；TD Economics/Bloomberg 11/27周表亦为19.3万。Myfxbook与Helious列19.5万，Econvitals列19.2万；部分路透报道为19.5万，本日历沿用所存共识约19.3万）。前值由18.9万上修2,000至19.1万。四周均值19.4万（较修订后的前值19.65万减少2,500；前值由19.6万上修500至19.65万）。续请（截至11/21当周，投保失业人数）173.0万，较前值下修后的168.6万增加4.4万，高于预期约172.0万（Econvitals）；前值由169.7万下修1.1万至168.6万。投保失业率1.1%，与前一周未修订的1.1%持平。续请四周均值172.525万（较修订后的前值172.2万增加3,250；前值由172.475万下修2,750至172.2万）。下一期12/10 08:30 ET公布（覆盖截至12/5当周）。","DOL官网（USDL 26-1749-NAT）2026-12-04查；赛前共识见CME Econoday、TD Economics/Bloomberg、Econvitals"),
 "ismm-20261201@investing":('（实际55.4/预期55.0）', '已公布（12/1 10:00 ET）：11月ISM制造业PMI为55.4，较10月55.5回落0.1个百分点，仍为连续第11个月扩张，高于街市共识约55.0（Reuters调查；gov.house、TD Economics/Bloomberg与Myfxbook赛前亦为55.0）。分项：新订单56.9（+1.4）、生产54.8（-4.2）、就业54.2（+1.8）、供应商交货60.2（+1.1，交货继续放缓）、库存51.0（-0.4）；价格指数70.2（-5.0，仍处扩张）。', 'ISM官网新闻稿（turk202611pmi.pdf）、PR Newswire、Reuters 2026-12-01'),
-"isms-20261203@investing":('（共识约54.5，部分日历54.6；前值54.5）', '街市共识略收窄：gov.house经济日历（12/1查阅）将11月ISM服务业PMI共识由11/29的约54.6下调回54.5，与TD Economics/Bloomberg 11/27周表一致；部分第三方日历仍列54.6。与10月实际54.5持平（10月当时预期54.8）。12/3 10:00 ET公布', 'gov.house经济日历、TD Economics/Bloomberg 2026-12-01查'),
+"isms-20261203@investing":("（实际55.8/预期54.5）","已公布（12/3 10:00 ET）：11月ISM服务业PMI为55.8，较10月54.5上升1.3个百分点，连续第29个月扩张，高于本日历所存街市共识约54.5（gov.house经济日历与TD Economics/Bloomberg 11/27周表为54.5；部分第三方日历赛前列54.6）。分项：商业活动59.4（前值53.8）、新订单61.9（前值55.9）、就业48.9（前值51.4，连续两月扩张后重回收缩）、供应商交货52.9（前值56.7）、价格指数68.5（前值73.0）、库存58.9（前值55.4）、库存情绪53.8（前值52.1）、积压订单50.5（前值58.0）、新出口订单56.1（前值55.2）、进口51.1（前值54.2）。下一次12月服务业PMI将于2027-01-07 10:00 ET公布。","ISM官网新闻稿（wong202611svcs.pdf）、PR Newswire 2026-12-04查"),
 "pce-20261223@investing":('（Nowcast环比约+0.10%/同比约3.75%，核心同比约3.38%；街市共识暂无）', '11月PCE将于12/23 08:30 ET与三季度GDP终值同日公布。克利夫兰联储Nowcast（12/2更新）：11月PCE环比+0.10%、核心+0.27%，同比3.75%、核心同比3.38%。2026年四季度年化：PCE 3.88%、核心PCE 3.54%（本日历12/01所记11/30更新为PCE环比+0.14%/同比3.78，四季度PCE 3.98%、核心3.54%；PCE月度与季率下修，核心月度与核心季率不变）。gov.house模型预测11月PCE同比约3.9%（80%区间3.7%–4.1%），核心同比约3.3%（区间3.2%–3.4%）。尚未查到统一的街市共识调查（gov.house经济日历与Econvitals共识栏仍为空）。10月实际为PCE环比+0.3%/同比+3.8%，核心环比+0.3%/同比+3.3%。', 'Cleveland Fed Inflation Nowcasting 12/02、gov.house、BEA 2026-12-03查'),
 "gdp-20261223@investing":("（第三次估算，街市共识暂无；第二次估算已上修至+4.3%）","三季度GDP终值（第三次估算）将于12/23 08:30 ET公布。第二次估算（11/25）已上修至年化+4.3%（初值+3.4%）。尚未查到针对终值的街市共识；该轮次通常修订幅度小于第二次估算。","BEA官网新闻稿与发布日程 2026-11-26查"),
 }
-CLAIMS_EXP='11/25已公布（截至11/21当周，感恩节提前至周三）：初请实际18.9万（预期约20.0万：华尔街日报/道琼斯调查中位数20.0万，Myfxbook亦列20.0万；前值下修至20.2万，原报20.3万），四周均值19.6万（前值下修至19.75万，原报19.775万）；续请（截至11/14）169.7万（前值上修至179.2万，原报176.3万），投保失业率1.1%（前值上修至1.2%，原报1.1%），四周均值172.475万。下一期恢复常规周四，12/3 08:30 ET公布（覆盖截至11/28当周）；初请街市共识约19.3万（前值18.9万）：CME Econoday为19.3万（区间19.0–19.8万），TD Economics/Bloomberg 11/27周表亦为19.3万；Myfxbook与Helious列19.5万，Econvitals列19.2万。续请（截至11/21当周）共识约172.0万（前值169.7万，Econvitals）；Econoday称上期初请四周均值为19.6万。——DOL官网（USDL 26-1732-NAT）、CME Econoday、TD Economics、Myfxbook、Helious、Econvitals 2026-12-03查'
+CLAIMS_EXP='12/3已公布（截至11/28当周）：初请实际18.1万（预期约19.3万：CME Econoday为19.3万，区间19.0–19.8万，TD Economics/Bloomberg 11/27周表亦为19.3万；Myfxbook与Helious列19.5万，Econvitals列19.2万；部分路透报道为19.5万，本日历沿用所存共识约19.3万；前值上修至19.1万，原报18.9万），四周均值19.4万（较修订后的前值减少2,500；前值上修500至19.65万，原报19.6万）；续请（截至11/21）173.0万（预期约172.0万，Econvitals；前值下修至168.6万，原报169.7万），投保失业率1.1%持平（前值未修订），四周均值172.525万（较修订后的前值增加3,250；前值下修2,750至172.2万，原报172.475万）。下一期12/10 08:30 ET公布（覆盖截至12/5当周）。——DOL官网（USDL 26-1749-NAT）2026-12-04查'
 def addexp(uid,title,desc,cat):
     if uid in EXP:
         suf,txt,src=EXP[uid]
@@ -156,7 +158,7 @@ def addexp(uid,title,desc,cat):
     return title,desc
 cal=Calendar(); cal.add("prodid","-//Investing//sherlock//CN"); cal.add("version","2.0"); cal.add("calscale","GREGORIAN")
 cal.add("x-wr-calname","Investing"); cal.add("x-wr-timezone","Asia/Shanghai")
-stamp=datetime(2026,12,3,11,0,tzinfo=ZoneInfo("UTC"))
+stamp=datetime(2026,12,4,3,0,tzinfo=ZoneInfo("UTC"))
 def mk(uid,title,s,e,desc,allday):
     x=Event(); x.add("uid",uid); x.add("dtstamp",stamp); x.add("summary",title); x.add("dtstart",s); x.add("dtend",e); x.add("description",desc)
     if allday: x.add("transp","TRANSPARENT")
@@ -165,11 +167,13 @@ for c,u,t,s,e,d,a in ev:
     t,d=addexp(u,t,d,c); cal.add_component(mk(u,t,s,e,d,a))
 # jobless claims
 cn="美国劳工部(DOL)每周四08:30 ET发布；节假日可能调整"
-x=mk("claims-weekly-est@investing","美国初请失业金人数",datetime(2026,11,5,21,30,tzinfo=SH),datetime(2026,11,5,22,0,tzinfo=SH),"美东时间: 每周四 08:30 ET（冬令时=北京21:30）\n"+cn+"\n感恩节周已改为周三11/25发布；下一期12/3恢复周四\n来源: "+DOL+"\n预期："+CLAIMS_EXP+"\n预期更新于 2026-12-03",False)
-x.add("rrule",{"freq":"weekly","byday":"TH","until":datetime(2027,3,11,13,30,tzinfo=ZoneInfo("UTC"))}); x.add("exdate",datetime(2026,11,26,21,30,tzinfo=SH)); cal.add_component(x)
+x=mk("claims-weekly-est@investing","美国初请失业金人数",datetime(2026,11,5,21,30,tzinfo=SH),datetime(2026,11,5,22,0,tzinfo=SH),"美东时间: 每周四 08:30 ET（冬令时=北京21:30）\n"+cn+"\n感恩节周已改为周三11/25发布；12/3当周改为单独事件，下一期12/10\n来源: "+DOL+"\n预期："+CLAIMS_EXP+"\n预期更新于 2026-12-04",False)
+x.add("rrule",{"freq":"weekly","byday":"TH","until":datetime(2027,3,11,13,30,tzinfo=ZoneInfo("UTC"))}); x.add("exdate",datetime(2026,11,26,21,30,tzinfo=SH)); x.add("exdate",datetime(2026,12,3,21,30,tzinfo=SH)); cal.add_component(x)
 x=mk("claims-weekly-edt@investing","美国初请失业金人数",datetime(2027,3,18,20,30,tzinfo=SH),datetime(2027,3,18,21,0,tzinfo=SH),"美东时间: 每周四 08:30 ET（夏令时=北京20:30）\n"+cn+"\n来源: "+DOL,False)
 x.add("rrule",{"freq":"weekly","byday":"TH","until":datetime(2027,3,25,12,30,tzinfo=ZoneInfo("UTC"))}); cal.add_component(x)
 T("宏观","claims-20261125@investing","美国初请失业金人数（感恩节提前至周三）",(2026,11,25),(8,30),DOL,"FRED发布日历（Unemployment Insurance Weekly Claims，rid=180；注明日期来自数据源）已列出周三11/25 07:30 CT（=08:30 ET）发布；Investing.com经济日历亦已列该日。周四11/26为感恩节休市，每周四重复事件已排除该日")
+_c,_u,_t,_s,_e,_d,_a=ev[-1]; _t,_d=addexp(_u,_t,_d,_c); cal.add_component(mk(_u,_t,_s,_e,_d,_a))
+T("宏观","claims-20261203@investing","美国初请失业金人数",(2026,12,3),(8,30),DOL,"常规周四08:30 ET发布（覆盖截至11/28当周）。该日已从每周四重复事件中排除，单独记录本期实际值")
 _c,_u,_t,_s,_e,_d,_a=ev[-1]; _t,_d=addexp(_u,_t,_d,_c); cal.add_component(mk(_u,_t,_s,_e,_d,_a))
 cal.add_missing_timezones()
 open("Investing.ics","wb").write(cal.to_ical())
