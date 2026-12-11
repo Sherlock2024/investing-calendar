@@ -35,7 +35,7 @@ SUMMARY:美国10月CPI（实际环比+0.4%/核心+0.3%；预期+0.3%/+0.2%
  ）
 DTSTART;TZID=Asia/Shanghai:20261110T213000
 DTEND;TZID=Asia/Shanghai:20261110T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:cpi-20261110@investing
 DESCRIPTION:美东时间: 2026-11-10 08:30 ET\n北京时间: 2026-11-10 21
  :30\n来源: https://www.bls.gov/schedule/2026/home.htm\n预期：已公
@@ -48,45 +48,40 @@ DESCRIPTION:美东时间: 2026-11-10 08:30 ET\n北京时间: 2026-11-10 21
  6-11-11
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:美国11月CPI（共识同比约3.7%/环比约-0.1%，核心同比
- 约2.9%/核心环比约+0.2%；Nowcast环比约-0.06%/同比约3.73%）
+SUMMARY:美国11月CPI（实际同比+3.7%/环比-0.1%，核心同比+2.9%
+ /核心环比+0.2%，均符合预期）
 DTSTART;TZID=Asia/Shanghai:20261210T213000
 DTEND;TZID=Asia/Shanghai:20261210T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:cpi-20261210@investing
 DESCRIPTION:美东时间: 2026-12-10 08:30 ET\n北京时间: 2026-12-10 21
- :30\n来源: https://www.bls.gov/schedule/2026/home.htm\n预期：街市
- 共识同比仍约3.7%，环比由此前0.0%下调至约-0.1%。Nowflation
- 所列Street/FMP日历估计（截至2026-12-06）11月CPI同比为3.7%，
- 环比-0.1%（该来源12/5曾列环比0.0%、同比3.7%；12/4曾列同
- 比3.8%），核心同比2.9%、核心环比+0.2%。Nowflation预测页（
- 12/7查阅）写明今日对11月CPI的预测为同比3.7%（未四舍五
- 入3.71%），街市共识3.7%；其日历写共识四个分级目标为
- 同比3.7%、环比-0.1%，核心同比2.9%、核心环比0.2%。gov.house
- 经济日历（12/6 13:00 ET备案）同比共识亦为3.7%，核心同比
- 2.9%，核心环比+0.2%。克利夫兰联储Nowcast表内Updated栏为12/
- 08：11月CPI环比-0.06%、核心+0.21%，同比3.73%、核心同比2.87%
- ，11月月度与本日历上一版（12/07更新）相同。2026年四季
- 度年化：CPI 3.66%、核心CPI 3.40%、PCE 3.63%、核心PCE 3.54%（
- 上一版12/07更新为四季度CPI 4.06%、PCE 3.86%；四季度CPI下修
- 0.40个百分点、PCE下修0.23个百分点，核心季率均不变）。
- 12月Nowcast：CPI环比+0.09%/同比3.53%（上一版+0.38%/3.83%），
- 核心环比+0.24%/同比2.91%不变；PCE环比+0.18%/同比3.60%（上
- 一版+0.35%/3.77%），核心环比+0.28%/同比3.34%不变。12/08的12
- 月与四季度Nowcast明显下修，均为整体项下修，核心项未
- 变。Nowflation自身预测（暂定回执）同比约3.71%（此前12/6
- 日历在12/5曾列约3.75%）；Kalshi隐含均值约3.68%（此前约3.6
- 9%）。gov.house模型预测11月CPI同比约4.1%（80%区间3.8%–4.4%
- ），仍高于街市共识与Nowcast。12/10 08:30 ET公布\n预期来源
- : Nowflation日历与预测页（Street/FMP截至2026-12-06）、gov.house
- 经济日历 12/06 13:00 ET、Cleveland Fed Inflation Nowcasting 12/08 202
- 6-12-09查\n预期更新于 2026-12-09
+ :30\n来源: https://www.bls.gov/schedule/2026/home.htm\n预期：已公
+ 布（12/10 08:30 ET，北京12/10 21:30，USDL-26-1764）：11月CPI环
+ 比-0.1%（季调，10月+0.4%、9月+0.6%），为五个月来首次下
+ 降、最弱读数；同比+3.7%（未季调；BLS因去年政府停摆未
+ 能发布10月同比，9月同比亦为3.7%）。核心CPI（剔除食品
+ 和能源）环比+0.2%（此前连续三个月+0.3%；未四舍五入约+
+ 0.245%），同比+2.9%。四项均符合本日历所存街市共识（同
+ 比约3.7%、环比约-0.1%、核心同比约2.9%、核心环比约+0.2%
+ ；CNBC引Dow Jones共识亦全部符合；Reuters称环比符合经济学
+ 家预期）。分项：能源环比-4.6%（10月+0.7%），其中汽油-8
+ .6%，为整体下降的最大贡献；食品+0.5%（连续第二个月）
+ ，其中家庭食品+0.6%、外出就餐+0.3%；住房+0.4%（同比+3.7%
+ ）；二手车和卡车-1.6%；服装-0.1%；机票持平（同比+29.7%
+ ）。同比：能源+13.9%、食品+3.4%。CPI-U指数336.040。赛前克
+ 利夫兰联储Nowcast（12/9）：同比3.73%、核心同比2.87%。12月
+ CPI定于2027-01-13 08:30 ET公布。赛前预期记录：街市共识同
+ 比约3.7%、环比约-0.1%、核心同比约2.9%、核心环比约+0.2%
+ ；克利夫兰联储Nowcast 11月CPI环比-0.06%、核心+0.21%，同比3
+ .73%、核心同比2.87%\n预期来源: BLS官网CPI新闻稿（USDL-26-17
+ 64）2026-12-10；CNBC、Reuters 2026-12-10；赛前共识见Nowflation、
+ gov.house\n预期更新于 2026-12-11
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:美国12月CPI
 DTSTART;TZID=Asia/Shanghai:20270113T213000
 DTEND;TZID=Asia/Shanghai:20270113T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:cpi-20270113@investing
 DESCRIPTION:美东时间: 2027-01-13 08:30 ET\n北京时间: 2027-01-13 21
  :30\n来源: https://www.bls.gov/schedule/2027/home.htm\n预期：暂无
@@ -96,7 +91,7 @@ BEGIN:VEVENT
 SUMMARY:美国1月CPI
 DTSTART;TZID=Asia/Shanghai:20270211T213000
 DTEND;TZID=Asia/Shanghai:20270211T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:cpi-20270211@investing
 DESCRIPTION:美东时间: 2027-02-11 08:30 ET\n北京时间: 2027-02-11 21
  :30\n来源: https://www.bls.gov/schedule/2027/home.htm\n预期：暂无
@@ -106,7 +101,7 @@ BEGIN:VEVENT
 SUMMARY:美国2月CPI
 DTSTART;TZID=Asia/Shanghai:20270310T213000
 DTEND;TZID=Asia/Shanghai:20270310T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:cpi-20270310@investing
 DESCRIPTION:美东时间: 2027-03-10 08:30 ET\n北京时间: 2027-03-10 21
  :30\n来源: https://www.bls.gov/schedule/2027/home.htm\n预期：暂无
@@ -116,7 +111,7 @@ BEGIN:VEVENT
 SUMMARY:美国3月CPI
 DTSTART;TZID=Asia/Shanghai:20270413T203000
 DTEND;TZID=Asia/Shanghai:20270413T210000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:cpi-20270413@investing
 DESCRIPTION:美东时间: 2027-04-13 08:30 ET\n北京时间: 2027-04-13 20
  :30\n来源: https://www.bls.gov/schedule/2027/home.htm\n预期：暂无
@@ -127,7 +122,7 @@ SUMMARY:美国10月PPI（实际环比+0.3%/同比+6.5%；预期+0.4%，核
  心+0.3%符合预期）
 DTSTART;TZID=Asia/Shanghai:20261113T213000
 DTEND;TZID=Asia/Shanghai:20261113T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:ppi-20261113@investing
 DESCRIPTION:美东时间: 2026-11-13 08:30 ET\n北京时间: 2026-11-13 21
  :30\n来源: https://www.bls.gov/schedule/2026/home.htm\n预期：已公
@@ -142,30 +137,36 @@ DESCRIPTION:美东时间: 2026-11-13 08:30 ET\n北京时间: 2026-11-13 21
  2026-11-14
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:美国11月PPI（街市共识暂无；Continuum预览整体环比
- 约-0.1%、核心约+0.3%）
+SUMMARY:美国11月PPI（街市共识整体环比约-0.1%、核心环比
+ 约+0.2%；Trading Economics）
 DTSTART;TZID=Asia/Shanghai:20261215T213000
 DTEND;TZID=Asia/Shanghai:20261215T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:ppi-20261215@investing
 DESCRIPTION:美东时间: 2026-12-15 08:30 ET\n北京时间: 2026-12-15 21
  :30\n来源: https://www.bls.gov/schedule/2026/home.htm\n预期：11月PPI
- 将于12/15 08:30 ET公布。Investing.com核心PPI日历尚未列出11月
- 预测（仅列前值：核心环比+0.3%、同比+5.0%）。gov.house经
- 济日历亦未给出PPI共识。Continuum Economics（2026-11-23预览，
- 为该机构自身预测、非街市调查中位数）预计整体PPI环
- 比-0.1%（能源回落），同比由10月+6.5%降至约5.9%；核心（
- 剔食品能源）环比+0.3%、同比维持约5.1%；剔食品、能源
- 和贸易服务环比约+0.2%、同比约4.8%（10月+4.9%）。10月实
- 际为最终需求PPI环比+0.3%、同比+6.5%，核心环比+0.3%、同
- 比+5.0%。\n预期来源: Investing.com、Continuum Economics 2026-11-23
- 预览、BLS 2026-12-05查\n预期更新于 2026-12-05
+ 将于12/15 08:30 ET（北京12/15 21:30）公布。12/11查阅：Trading 
+ Economics日历“Consensus”栏列出11月PPI环比共识-0.1%（前值+
+ 0.3%），核心PPI（剔食品能源）环比共识+0.2%（前值+0.3%）
+ ；PPI同比共识栏为空。本日历据此将街市共识由“暂无
+ ”改为整体环比约-0.1%、核心环比约+0.2%。注意：FXEmpire
+ 与Trading Economics自身预测（TEForecast）列为整体环比+0.1%、
+ 核心环比+0.2%；for-ex.news未提供PPI预期。Finviz下周日历预
+ 期栏尚未列出PPI。Continuum Economics（2026-11-23预览，为该机
+ 构自身预测、非街市调查中位数）预计整体PPI环比-0.1%（
+ 能源回落），同比由10月+6.5%降至约5.9%；核心（剔食品能
+ 源）环比+0.3%、同比维持约5.1%；剔食品、能源和贸易服
+ 务环比约+0.2%、同比约4.8%（10月+4.9%）。10月实际为最终
+ 需求PPI环比+0.3%、同比+6.5%，核心环比+0.3%、同比+5.0%。11
+ 月CPI（12/10公布）环比-0.1%、汽油-8.6%\n预期来源: Trading Ec
+ onomics PPI日历（Consensus栏）2026-12-11查；FXEmpire；Continuum Ec
+ onomics 2026-11-23预览；BLS\n预期更新于 2026-12-11
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:美国12月PPI
 DTSTART;TZID=Asia/Shanghai:20270114T213000
 DTEND;TZID=Asia/Shanghai:20270114T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:ppi-20270114@investing
 DESCRIPTION:美东时间: 2027-01-14 08:30 ET\n北京时间: 2027-01-14 21
  :30\n来源: https://www.bls.gov/schedule/2027/home.htm\n预期：暂无
@@ -175,7 +176,7 @@ BEGIN:VEVENT
 SUMMARY:美国1月PPI
 DTSTART;TZID=Asia/Shanghai:20270212T213000
 DTEND;TZID=Asia/Shanghai:20270212T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:ppi-20270212@investing
 DESCRIPTION:美东时间: 2027-02-12 08:30 ET\n北京时间: 2027-02-12 21
  :30\n来源: https://www.bls.gov/schedule/2027/home.htm\n预期：暂无
@@ -185,7 +186,7 @@ BEGIN:VEVENT
 SUMMARY:美国2月PPI
 DTSTART;TZID=Asia/Shanghai:20270312T213000
 DTEND;TZID=Asia/Shanghai:20270312T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:ppi-20270312@investing
 DESCRIPTION:美东时间: 2027-03-12 08:30 ET\n北京时间: 2027-03-12 21
  :30\n来源: https://www.bls.gov/schedule/2027/home.htm\n预期：暂无
@@ -195,7 +196,7 @@ BEGIN:VEVENT
 SUMMARY:美国3月PPI
 DTSTART;TZID=Asia/Shanghai:20270414T203000
 DTEND;TZID=Asia/Shanghai:20270414T210000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:ppi-20270414@investing
 DESCRIPTION:美东时间: 2027-04-14 08:30 ET\n北京时间: 2027-04-14 20
  :30\n来源: https://www.bls.gov/schedule/2027/home.htm\n预期：暂无
@@ -206,7 +207,7 @@ SUMMARY:美国10月非农就业报告（实际 +16.5万/失业率4.1%；
  预期约+5.9~6.5万）
 DTSTART;TZID=Asia/Shanghai:20261106T213000
 DTEND;TZID=Asia/Shanghai:20261106T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:nfp-20261106@investing
 DESCRIPTION:美东时间: 2026-11-06 08:30 ET\n北京时间: 2026-11-06 21
  :30\n来源: https://www.bls.gov/schedule/2026/home.htm\n预期：已公
@@ -226,7 +227,7 @@ SUMMARY:美国11月非农就业报告（实际 -0.6万/失业率4.0%；预
  期约+9.0万）
 DTSTART;TZID=Asia/Shanghai:20261204T213000
 DTEND;TZID=Asia/Shanghai:20261204T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:nfp-20261204@investing
 DESCRIPTION:美东时间: 2026-12-04 08:30 ET\n北京时间: 2026-12-04 21
  :30\n来源: https://www.bls.gov/schedule/2026/home.htm\n预期：已公
@@ -248,7 +249,7 @@ BEGIN:VEVENT
 SUMMARY:美国12月非农就业报告
 DTSTART;TZID=Asia/Shanghai:20270108T213000
 DTEND;TZID=Asia/Shanghai:20270108T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:nfp-20270108@investing
 DESCRIPTION:美东时间: 2027-01-08 08:30 ET\n北京时间: 2027-01-08 21
  :30\n来源: https://www.bls.gov/schedule/2027/home.htm\n预期：暂无
@@ -258,7 +259,7 @@ BEGIN:VEVENT
 SUMMARY:美国1月非农就业报告
 DTSTART;TZID=Asia/Shanghai:20270205T213000
 DTEND;TZID=Asia/Shanghai:20270205T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:nfp-20270205@investing
 DESCRIPTION:美东时间: 2027-02-05 08:30 ET\n北京时间: 2027-02-05 21
  :30\n来源: https://www.bls.gov/schedule/2027/home.htm\n预期：暂无
@@ -268,7 +269,7 @@ BEGIN:VEVENT
 SUMMARY:美国2月非农就业报告
 DTSTART;TZID=Asia/Shanghai:20270305T213000
 DTEND;TZID=Asia/Shanghai:20270305T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:nfp-20270305@investing
 DESCRIPTION:美东时间: 2027-03-05 08:30 ET\n北京时间: 2027-03-05 21
  :30\n来源: https://www.bls.gov/schedule/2027/home.htm\n预期：暂无
@@ -278,7 +279,7 @@ BEGIN:VEVENT
 SUMMARY:美国3月非农就业报告
 DTSTART;TZID=Asia/Shanghai:20270402T203000
 DTEND;TZID=Asia/Shanghai:20270402T210000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:nfp-20270402@investing
 DESCRIPTION:美东时间: 2027-04-02 08:30 ET\n北京时间: 2027-04-02 20
  :30\n来源: https://www.bls.gov/schedule/2027/home.htm\n预期：暂无
@@ -288,7 +289,7 @@ BEGIN:VEVENT
 SUMMARY:美国9月JOLTS职位空缺（实际752.3万/预期716万）
 DTSTART;TZID=Asia/Shanghai:20261103T230000
 DTEND;TZID=Asia/Shanghai:20261103T233000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:jolts-20261103@investing
 DESCRIPTION:美东时间: 2026-11-03 10:00 ET\n北京时间: 2026-11-03 23
  :00\n来源: https://www.bls.gov/schedule/news_release/jolts.htm\n预期
@@ -305,7 +306,7 @@ SUMMARY:美国10月JOLTS职位空缺（实际773.9万/预期约745万；9
  月修订至752.5万）
 DTSTART;TZID=Asia/Shanghai:20261201T230000
 DTEND;TZID=Asia/Shanghai:20261201T233000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:jolts-20261201@investing
 DESCRIPTION:美东时间: 2026-12-01 10:00 ET\n北京时间: 2026-12-01 23
  :00\n来源: https://www.bls.gov/schedule/news_release/jolts.htm\n预期
@@ -325,7 +326,7 @@ BEGIN:VEVENT
 SUMMARY:美国11月JOLTS职位空缺
 DTSTART;TZID=Asia/Shanghai:20270105T230000
 DTEND;TZID=Asia/Shanghai:20270105T233000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:jolts-20270105@investing
 DESCRIPTION:美东时间: 2027-01-05 10:00 ET\n北京时间: 2027-01-05 23
  :00\n来源: https://www.bls.gov/schedule/2027/home.htm\n预期：暂无
@@ -335,7 +336,7 @@ BEGIN:VEVENT
 SUMMARY:美国12月JOLTS职位空缺
 DTSTART;TZID=Asia/Shanghai:20270202T230000
 DTEND;TZID=Asia/Shanghai:20270202T233000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:jolts-20270202@investing
 DESCRIPTION:美东时间: 2027-02-02 10:00 ET\n北京时间: 2027-02-02 23
  :00\n来源: https://www.bls.gov/schedule/2027/home.htm\n预期：暂无
@@ -345,7 +346,7 @@ BEGIN:VEVENT
 SUMMARY:美国1月JOLTS职位空缺
 DTSTART;TZID=Asia/Shanghai:20270309T230000
 DTEND;TZID=Asia/Shanghai:20270309T233000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:jolts-20270309@investing
 DESCRIPTION:美东时间: 2027-03-09 10:00 ET\n北京时间: 2027-03-09 23
  :00\n来源: https://www.bls.gov/schedule/2027/home.htm\n预期：暂无
@@ -355,7 +356,7 @@ BEGIN:VEVENT
 SUMMARY:美国2月JOLTS职位空缺
 DTSTART;TZID=Asia/Shanghai:20270330T220000
 DTEND;TZID=Asia/Shanghai:20270330T223000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:jolts-20270330@investing
 DESCRIPTION:美东时间: 2027-03-30 10:00 ET\n北京时间: 2027-03-30 22
  :00\n来源: https://www.bls.gov/schedule/2027/home.htm\n预期：暂无
@@ -366,7 +367,7 @@ SUMMARY:美国10月PCE/个人收入与支出（实际环比+0.3%/同比+3.
  8%，核心同比+3.3%；预期+0.3%/+3.8%，核心同比+3.2%）
 DTSTART;TZID=Asia/Shanghai:20261125T213000
 DTEND;TZID=Asia/Shanghai:20261125T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:pce-20261125@investing
 DESCRIPTION:美东时间: 2026-11-25 08:30 ET\n北京时间: 2026-11-25 21
  :30\n来源: https://www.bea.gov/news/schedule (JSON: https://apps.bea.gov
@@ -389,7 +390,7 @@ SUMMARY:美国三季度GDP修正值(第二次估算)（实际年化+4.3%
  ；第二次估算共识约+3.6%，初值+3.4%）
 DTSTART;TZID=Asia/Shanghai:20261125T213000
 DTEND;TZID=Asia/Shanghai:20261125T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:gdp-20261125@investing
 DESCRIPTION:美东时间: 2026-11-25 08:30 ET\n北京时间: 2026-11-25 21
  :30\n来源: https://www.bea.gov/news/schedule (JSON: https://apps.bea.gov
@@ -409,35 +410,37 @@ DESCRIPTION:美东时间: 2026-11-25 08:30 ET\n北京时间: 2026-11-25 21
  ov.house经济日历\n预期更新于 2026-11-26
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:美国11月PCE/个人收入与支出（Nowcast环比约+0.10%/同
- 比约3.75%，核心同比约3.38%；街市共识暂无）
+SUMMARY:美国11月PCE/个人收入与支出（Nowcast环比约+0.06%/同
+ 比约3.70%，核心同比约3.36%；街市共识暂无）
 DTSTART;TZID=Asia/Shanghai:20261223T213000
 DTEND;TZID=Asia/Shanghai:20261223T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:pce-20261223@investing
 DESCRIPTION:美东时间: 2026-12-23 08:30 ET\n北京时间: 2026-12-23 21
  :30\n来源: https://www.bea.gov/news/schedule (JSON: https://apps.bea.gov
  /API/signup/release_dates.json)\n预期：11月PCE将于12/23 08:30 ET与
- 三季度GDP终值同日公布。克利夫兰联储Nowcast（12/8更新）
- ：11月PCE环比+0.10%、核心+0.27%，同比3.75%、核心同比3.38%
- ，11月月度与上一版（12/7更新）所记相同。2026年四季度
- 年化：PCE 3.63%、核心PCE 3.54%（上一版所记12/7更新为四季
- 度PCE 3.86%、核心3.54%；PCE季率下修0.23个百分点，核心季
- 率不变）。12月Nowcast为PCE环比+0.18%/同比3.60%（上一版+0.35
- %/3.77%），核心环比+0.28%/同比3.34%不变。12/08的12月与四季
- 度Nowcast明显下修，核心项未变。gov.house模型预测11月PCE
- 同比约3.9%（80%区间3.7%–4.1%），核心同比约3.3%（区间3.2%
- –3.4%），与此前相同。尚未查到统一的街市共识调查。1
- 0月实际为PCE环比+0.3%/同比+3.8%，核心环比+0.3%/同比+3.3%。
- \n预期来源: Cleveland Fed Inflation Nowcasting 12/08、gov.house、BEA
-  2026-12-09查\n预期更新于 2026-12-09
+ 三季度GDP终值同日公布。克利夫兰联储Nowcast（表内Updated
+ 栏12/10）：11月PCE环比+0.06%、核心+0.25%，同比3.70%、核心
+ 同比3.36%；较本日历上一版所记（12/8更新：环比+0.10%、
+ 核心+0.27%，同比3.75%、核心同比3.38%）整体与核心均小幅
+ 下修。2026年四季度年化：PCE 3.51%、核心PCE 3.49%（上一版
+ 所记12/8更新为3.63%、3.54%）。12月Nowcast为PCE环比+0.18%/同
+ 比3.56%（上一版+0.18%/3.60%），核心环比+0.28%/同比3.32%（上
+ 一版+0.28%/3.34%）。11月CPI（12/10公布）：环比-0.1%、同比+3
+ .7%，核心环比+0.2%、同比+2.9%。gov.house模型预测11月PCE同
+ 比约3.9%（80%区间3.7%–4.1%），核心同比约3.3%（区间3.2%–
+ 3.4%）。Nowflation日历与Finviz尚未列出11月PCE共识；尚未查
+ 到统一的街市共识调查。10月实际为PCE环比+0.3%/同比+3.8%
+ ，核心环比+0.3%/同比+3.3%\n预期来源: Cleveland Fed Inflation No
+ wcasting（Updated 12/10）、BLS CPI 2026-12-10、gov.house、BEA 2026-12
+ -11查\n预期更新于 2026-12-11
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:美国三季度GDP终值(第三次估算)（第三次估算，街
  市共识暂无；第二次估算已上修至+4.3%）
 DTSTART;TZID=Asia/Shanghai:20261223T213000
 DTEND;TZID=Asia/Shanghai:20261223T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:gdp-20261223@investing
 DESCRIPTION:美东时间: 2026-12-23 08:30 ET\n北京时间: 2026-12-23 21
  :30\n来源: https://www.bea.gov/news/schedule (JSON: https://apps.bea.gov
@@ -451,7 +454,7 @@ BEGIN:VEVENT
 SUMMARY:美国12月PCE/个人收入与支出
 DTSTART;TZID=Asia/Shanghai:20270128T213000
 DTEND;TZID=Asia/Shanghai:20270128T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:pce-20270128@investing
 DESCRIPTION:美东时间: 2027-01-28 08:30 ET\n北京时间: 2027-01-28 21
  :30\n来源: https://www.bea.gov/news/schedule (JSON: https://apps.bea.gov
@@ -461,7 +464,7 @@ BEGIN:VEVENT
 SUMMARY:美国四季度GDP初值
 DTSTART;TZID=Asia/Shanghai:20270128T213000
 DTEND;TZID=Asia/Shanghai:20270128T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:gdp-20270128@investing
 DESCRIPTION:美东时间: 2027-01-28 08:30 ET\n北京时间: 2027-01-28 21
  :30\n2027年日期与时间已由BEA官方JSON列出；GDP初值/修正值
@@ -473,7 +476,7 @@ BEGIN:VEVENT
 SUMMARY:美国1月PCE/个人收入与支出
 DTSTART;TZID=Asia/Shanghai:20270225T213000
 DTEND;TZID=Asia/Shanghai:20270225T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:pce-20270225@investing
 DESCRIPTION:美东时间: 2027-02-25 08:30 ET\n北京时间: 2027-02-25 21
  :30\n来源: https://www.bea.gov/news/schedule (JSON: https://apps.bea.gov
@@ -483,7 +486,7 @@ BEGIN:VEVENT
 SUMMARY:美国四季度GDP修正值
 DTSTART;TZID=Asia/Shanghai:20270225T213000
 DTEND;TZID=Asia/Shanghai:20270225T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:gdp-20270225@investing
 DESCRIPTION:美东时间: 2027-02-25 08:30 ET\n北京时间: 2027-02-25 21
  :30\n2027年日期与时间已由BEA官方JSON列出；GDP初值/修正值
@@ -495,7 +498,7 @@ BEGIN:VEVENT
 SUMMARY:美国2月PCE/个人收入与支出
 DTSTART;TZID=Asia/Shanghai:20270331T203000
 DTEND;TZID=Asia/Shanghai:20270331T210000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:pce-20270331@investing
 DESCRIPTION:美东时间: 2027-03-31 08:30 ET\n北京时间: 2027-03-31 20
  :30\n来源: https://www.bea.gov/news/schedule (JSON: https://apps.bea.gov
@@ -505,7 +508,7 @@ BEGIN:VEVENT
 SUMMARY:美国四季度GDP终值
 DTSTART;TZID=Asia/Shanghai:20270331T203000
 DTEND;TZID=Asia/Shanghai:20270331T210000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:gdp-20270331@investing
 DESCRIPTION:美东时间: 2027-03-31 08:30 ET\n北京时间: 2027-03-31 20
  :30\n2027年日期与时间已由BEA官方JSON列出；GDP初值/修正值
@@ -517,7 +520,7 @@ BEGIN:VEVENT
 SUMMARY:美国3月PCE/个人收入与支出
 DTSTART;TZID=Asia/Shanghai:20270429T203000
 DTEND;TZID=Asia/Shanghai:20270429T210000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:pce-20270429@investing
 DESCRIPTION:美东时间: 2027-04-29 08:30 ET\n北京时间: 2027-04-29 20
  :30\n来源: https://www.bea.gov/news/schedule (JSON: https://apps.bea.gov
@@ -527,7 +530,7 @@ BEGIN:VEVENT
 SUMMARY:美国一季度GDP初值
 DTSTART;TZID=Asia/Shanghai:20270429T203000
 DTEND;TZID=Asia/Shanghai:20270429T210000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:gdp-20270429@investing
 DESCRIPTION:美东时间: 2027-04-29 08:30 ET\n北京时间: 2027-04-29 20
  :30\n2027年日期与时间已由BEA官方JSON列出；GDP初值/修正值
@@ -540,7 +543,7 @@ SUMMARY:美国10月零售销售（实际整体环比+0.2%/扣汽车+0.6%
  ；预期+0.2%/+0.4%）
 DTSTART;TZID=Asia/Shanghai:20261117T213000
 DTEND;TZID=Asia/Shanghai:20261117T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:retail-20261117@investing
 DESCRIPTION:美东时间: 2026-11-17 08:30 ET\n北京时间: 2026-11-17 21
  :30\nCensus Advance Monthly Retail Trade Report\n来源: https://www.censu
@@ -561,7 +564,7 @@ BEGIN:VEVENT
 SUMMARY:美国11月零售销售
 DTSTART;TZID=Asia/Shanghai:20261216T213000
 DTEND;TZID=Asia/Shanghai:20261216T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:retail-20261216@investing
 DESCRIPTION:美东时间: 2026-12-16 08:30 ET\n北京时间: 2026-12-16 21
  :30\nCensus Advance Monthly Retail Trade Report\n来源: https://www.censu
@@ -571,7 +574,7 @@ BEGIN:VEVENT
 SUMMARY:美国12月零售销售
 DTSTART;TZID=Asia/Shanghai:20270115T213000
 DTEND;TZID=Asia/Shanghai:20270115T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:retail-20270115@investing
 DESCRIPTION:美东时间: 2027-01-15 08:30 ET\n北京时间: 2027-01-15 21
  :30\nCensus Advance Monthly Retail Trade Report\n来源: https://www.censu
@@ -581,7 +584,7 @@ BEGIN:VEVENT
 SUMMARY:美国1月零售销售
 DTSTART;TZID=Asia/Shanghai:20270217T213000
 DTEND;TZID=Asia/Shanghai:20270217T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:retail-20270217@investing
 DESCRIPTION:美东时间: 2027-02-17 08:30 ET\n北京时间: 2027-02-17 21
  :30\nCensus Advance Monthly Retail Trade Report\n来源: https://www.censu
@@ -591,7 +594,7 @@ BEGIN:VEVENT
 SUMMARY:美国2月零售销售
 DTSTART;TZID=Asia/Shanghai:20270316T203000
 DTEND;TZID=Asia/Shanghai:20270316T210000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:retail-20270316@investing
 DESCRIPTION:美东时间: 2027-03-16 08:30 ET\n北京时间: 2027-03-16 20
  :30\nCensus Advance Monthly Retail Trade Report\n来源: https://www.censu
@@ -601,7 +604,7 @@ BEGIN:VEVENT
 SUMMARY:美国3月零售销售
 DTSTART;TZID=Asia/Shanghai:20270416T203000
 DTEND;TZID=Asia/Shanghai:20270416T210000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:retail-20270416@investing
 DESCRIPTION:美东时间: 2027-04-16 08:30 ET\n北京时间: 2027-04-16 20
  :30\nCensus Advance Monthly Retail Trade Report\n来源: https://www.censu
@@ -611,7 +614,7 @@ BEGIN:VEVENT
 SUMMARY:ISM10月制造业PMI（实际55.5/预期54.6）
 DTSTART;TZID=Asia/Shanghai:20261102T230000
 DTEND;TZID=Asia/Shanghai:20261102T233000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:ismm-20261102@investing
 DESCRIPTION:美东时间: 2026-11-02 10:00 ET\n北京时间: 2026-11-02 23
  :00\n来源: https://www.ismworld.org/supply-management-news-and-reports/r
@@ -625,7 +628,7 @@ BEGIN:VEVENT
 SUMMARY:ISM11月制造业PMI（实际55.4/预期55.0）
 DTSTART;TZID=Asia/Shanghai:20261201T230000
 DTEND;TZID=Asia/Shanghai:20261201T233000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:ismm-20261201@investing
 DESCRIPTION:美东时间: 2026-12-01 10:00 ET\n北京时间: 2026-12-01 23
  :00\n来源: https://www.ismworld.org/supply-management-news-and-reports/r
@@ -643,7 +646,7 @@ BEGIN:VEVENT
 SUMMARY:ISM10月服务业PMI（实际54.5/预期54.8）
 DTSTART;TZID=Asia/Shanghai:20261104T230000
 DTEND;TZID=Asia/Shanghai:20261104T233000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:isms-20261104@investing
 DESCRIPTION:美东时间: 2026-11-04 10:00 ET\n北京时间: 2026-11-04 23
  :00\n来源: https://www.ismworld.org/supply-management-news-and-reports/r
@@ -661,7 +664,7 @@ BEGIN:VEVENT
 SUMMARY:ISM11月服务业PMI（实际55.8/预期54.5）
 DTSTART;TZID=Asia/Shanghai:20261203T230000
 DTEND;TZID=Asia/Shanghai:20261203T233000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:isms-20261203@investing
 DESCRIPTION:美东时间: 2026-12-03 10:00 ET\n北京时间: 2026-12-03 23
  :00\n来源: https://www.ismworld.org/supply-management-news-and-reports/r
@@ -684,7 +687,7 @@ BEGIN:VEVENT
 SUMMARY:ISM12月制造业PMI
 DTSTART;TZID=Asia/Shanghai:20270105T230000
 DTEND;TZID=Asia/Shanghai:20270105T233000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:ismm-20270105@investing
 DESCRIPTION:美东时间: 2027-01-05 10:00 ET\n北京时间: 2027-01-05 23
  :00\nISM已公布2027年官方日程。制造业通常为每月第1个工
@@ -698,7 +701,7 @@ BEGIN:VEVENT
 SUMMARY:ISM1月制造业PMI
 DTSTART;TZID=Asia/Shanghai:20270201T230000
 DTEND;TZID=Asia/Shanghai:20270201T233000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:ismm-20270201@investing
 DESCRIPTION:美东时间: 2027-02-01 10:00 ET\n北京时间: 2027-02-01 23
  :00\nISM已公布2027年官方日程。制造业通常为每月第1个工
@@ -712,7 +715,7 @@ BEGIN:VEVENT
 SUMMARY:ISM2月制造业PMI
 DTSTART;TZID=Asia/Shanghai:20270301T230000
 DTEND;TZID=Asia/Shanghai:20270301T233000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:ismm-20270301@investing
 DESCRIPTION:美东时间: 2027-03-01 10:00 ET\n北京时间: 2027-03-01 23
  :00\nISM已公布2027年官方日程。制造业通常为每月第1个工
@@ -726,7 +729,7 @@ BEGIN:VEVENT
 SUMMARY:ISM3月制造业PMI
 DTSTART;TZID=Asia/Shanghai:20270401T220000
 DTEND;TZID=Asia/Shanghai:20270401T223000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:ismm-20270401@investing
 DESCRIPTION:美东时间: 2027-04-01 10:00 ET\n北京时间: 2027-04-01 22
  :00\nISM已公布2027年官方日程。制造业通常为每月第1个工
@@ -740,7 +743,7 @@ BEGIN:VEVENT
 SUMMARY:ISM12月服务业PMI
 DTSTART;TZID=Asia/Shanghai:20270107T230000
 DTEND;TZID=Asia/Shanghai:20270107T233000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:isms-20270107@investing
 DESCRIPTION:美东时间: 2027-01-07 10:00 ET\n北京时间: 2027-01-07 23
  :00\nISM已公布2027年官方日程。制造业通常为每月第1个工
@@ -754,7 +757,7 @@ BEGIN:VEVENT
 SUMMARY:ISM1月服务业PMI
 DTSTART;TZID=Asia/Shanghai:20270203T230000
 DTEND;TZID=Asia/Shanghai:20270203T233000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:isms-20270203@investing
 DESCRIPTION:美东时间: 2027-02-03 10:00 ET\n北京时间: 2027-02-03 23
  :00\nISM已公布2027年官方日程。制造业通常为每月第1个工
@@ -768,7 +771,7 @@ BEGIN:VEVENT
 SUMMARY:ISM2月服务业PMI
 DTSTART;TZID=Asia/Shanghai:20270303T230000
 DTEND;TZID=Asia/Shanghai:20270303T233000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:isms-20270303@investing
 DESCRIPTION:美东时间: 2027-03-03 10:00 ET\n北京时间: 2027-03-03 23
  :00\nISM已公布2027年官方日程。制造业通常为每月第1个工
@@ -782,7 +785,7 @@ BEGIN:VEVENT
 SUMMARY:ISM3月服务业PMI
 DTSTART;TZID=Asia/Shanghai:20270405T220000
 DTEND;TZID=Asia/Shanghai:20270405T223000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:isms-20270405@investing
 DESCRIPTION:美东时间: 2027-04-05 10:00 ET\n北京时间: 2027-04-05 22
  :00\nISM已公布2027年官方日程。制造业通常为每月第1个工
@@ -797,7 +800,7 @@ SUMMARY:FOMC12月利率决议/声明（已公布：加息25bp至4.00%–4.
  25%，12-0；赛前押注加息25bp约94.9%）
 DTSTART;TZID=Asia/Shanghai:20261210T030000
 DTEND;TZID=Asia/Shanghai:20261210T033000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:fomc-stmt-20261209@investing
 DESCRIPTION:美东时间: 2026-12-09 14:00 ET\n北京时间: 2026-12-10 03
  :00\n会议为两天，第二天14:00 ET发布声明；附经济预测(SEP
@@ -831,46 +834,45 @@ BEGIN:VEVENT
 SUMMARY:美联储主席新闻发布会(12月FOMC)
 DTSTART;TZID=Asia/Shanghai:20261210T033000
 DTEND;TZID=Asia/Shanghai:20261210T043000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:fomc-pc-20261209@investing
 DESCRIPTION:美东时间: 2026-12-09 14:30 ET\n北京时间: 2026-12-10 03
  :30\n按惯例声明后30分钟举行\n来源: https://www.federalreserve.
  gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:FOMC1月利率决议/声明（1月加息25bp约73.5%，维持约26
- .5%；CME转述）
+SUMMARY:FOMC1月利率决议/声明（1月加息25bp约76.0%，维持约24
+ .0%；降息0%）
 DTSTART;TZID=Asia/Shanghai:20270128T030000
 DTEND;TZID=Asia/Shanghai:20270128T033000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:fomc-stmt-20270127@investing
 DESCRIPTION:美东时间: 2027-01-27 14:00 ET\n北京时间: 2027-01-28 03
  :00\n会议为两天，第二天14:00 ET发布声明\n来源: https://www.
  federalreserve.gov/monetarypolicy/fomccalendars.htm\n预期：当前目标
- 区间4.00%–4.25%（12/9以12-0投票加息25bp）。新闻转述CME“
- 美联储观察”（FXBus/观点网 2026-12-10 06:20，决议后）：1
- 月加息25bp（至4.25%–4.50%）概率73.5%，维持不变26.5%；未
- 给出加息50bp分档。本次未能直接读取CME FedWatch官方工具
- （官网屏蔽本机访问），无官方工具时间戳。会前记录
- ——CME FedWatch Tool（2026-12-08 04:45:24 CT，1月合约ZQF7中价95.
- 8325，当时区间3.75%–4.00%，以下为以该区间为基准的累计
- 口径）：1月会后最可能仍落在4.25%–4.50%（67.0%，1 DAY 12/7
- 为64.5%，1 WEEK 12/1为63.1%；即若12月加25bp后再加一次），
- 其次4.00%–4.25% 29.5%（1 DAY 31.3%，1 WEEK 29.9%；12月加息后1
- 月按兵不动），4.50%–4.75% 3.5%（1 DAY 4.3%，1 WEEK 6.9%；累
- 计加息三次），维持在3.75%–4.00%为0.0%。累计看：加50bp
- 约67.0%、加25bp约29.5%、加75bp约3.5%。较本日历上一版（12/7
-  04:45 CT：+50bp 64.8%、+25bp 31.6%、+75bp 3.6%）相比，两次加息
- 升2.2个百分点至67.0%，一次加息降至29.5%，三次加息微降
- 至3.5%。1/27 14:00 ET公布\n预期来源: FXBus/观点网转述CME美
- 联储观察 2026-12-10 06:20；会前CME FedWatch Tool（12/08 04:45 CT
- ）\n预期更新于 2026-12-10
+ 区间4.00%–4.25%（12/9以12-0投票加息25bp）。按CME FedWatch同
+ 样方法由CME 30天联邦基金期货（ZQ）计算的分档概率（ter
+ minal.kryptomagazin.cz，数据截至2026-12-11 10:02 UTC＝北京18:02，
+ 当前区间400-425bp）：1月会后4.25%–4.50%（加息25bp）76.0%，
+ 4.00%–4.25%（维持）24.0%，无降息分档。新闻转述CME“美
+ 联储观察”：财联社/大河财立方（北京12/11 06:18）1月加
+ 息25bp 71.2%、维持28.8%；Yonhap Infomax（CME FedWatch 12/10 08:45 ET
+ ＝北京21:45，CPI公布后）1月加息25bp 80.4%（前一日74.1%）
+ 、维持19.6%、加息50bp 0.0%。各来源读数因时点不同有差异
+ ，本日历以最新带时间戳的期货隐含读数为准。上一版
+ 记录：FXBus/观点网（北京12/10 06:20）1月加息25bp 73.5%、维
+ 持26.5%。CME FedWatch官方工具仍屏蔽本机访问。11月CPI（12/1
+ 0）：同比+3.7%、环比-0.1%，核心同比+2.9%，符合预期。1/27
+  14:00 ET公布\n预期来源: terminal.kryptomagazin.cz CME FedWatch（ZQ
+ 期货，2026-12-11 10:02 UTC）；财联社/大河财立方 2026-12-11 06
+ :18；Yonhap Infomax（CME FedWatch 12/10 08:45 ET）；FXBus/观点网 20
+ 26-12-10 06:20\n预期更新于 2026-12-11
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:美联储主席新闻发布会(1月FOMC)
 DTSTART;TZID=Asia/Shanghai:20270128T033000
 DTEND;TZID=Asia/Shanghai:20270128T043000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:fomc-pc-20270127@investing
 DESCRIPTION:美东时间: 2027-01-27 14:30 ET\n北京时间: 2027-01-28 03
  :30\n按惯例声明后30分钟举行\n来源: https://www.federalreserve.
@@ -878,79 +880,74 @@ DESCRIPTION:美东时间: 2027-01-27 14:30 ET\n北京时间: 2027-01-28 03
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:FOMC3月利率决议/声明（自当前区间起至3月：累计
- 加50bp约54.2%，累计加25bp约38.9%，维持约7.0%；CME转述）
+ 加50bp约47.1%，累计加25bp约43.8%，维持约9.1%；降息0%）
 DTSTART;TZID=Asia/Shanghai:20270318T020000
 DTEND;TZID=Asia/Shanghai:20270318T023000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:fomc-stmt-20270317@investing
 DESCRIPTION:美东时间: 2027-03-17 14:00 ET\n北京时间: 2027-03-18 02
  :00\n会议为两天，第二天14:00 ET发布声明；附经济预测(SEP
  )\n来源: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
  \n预期：当前目标区间4.00%–4.25%（12/9以12-0投票加息25bp
- ）。新闻转述CME“美联储观察”（FXBus/观点网 2026-12-10 06
- :20，决议后）：到明年3月维持利率不变概率7.0%，累计加
- 息25bp 38.9%，累计加息50bp 54.2%（以当前4.00%–4.25%为基准
- ）。SEP（12/9）联邦基金利率中位数2027年末4.6%，对应2027
- 年再加息约两次。本次未能直接读取CME FedWatch官方工具
- 。会前记录——CME FedWatch Tool（2026-12-08 04:45:23 CT，3月合
- 约ZQH7中价95.5975，当时区间3.75%–4.00%）：3月会后目标区
- 间概率为4.50%–4.75% 49.1%（1 DAY 12/7为46.3%，1 WEEK 12/1为47.2%
- ）仍为众数，4.25%–4.50% 40.1%（1 DAY 41.3%，1 WEEK 39.3%）、4.
- 00%–4.25% 8.3%（1 DAY 9.4%，1 WEEK 8.5%）、4.75%–5.00% 2.5%（1 DA
- Y 3.0%，1 WEEK 5.0%），3.75%–4.00%为0.0%。即到3月累计加息三
- 次（至4.50%–4.75%）领先两次加息，差距约9.0个百分点。
- 较本日历上一版（12/7 04:45 CT，中价95.6075：+75bp 46.4%、+50b
- p 41.6%、+25bp 9.5%、+100bp 2.5%）相比，三次加息升2.7个百分
- 点至49.1%，两次加息降至40.1%，一次加息降至8.3%，累计四
- 次加息仍为2.5%。3/17 14:00 ET公布\n预期来源: FXBus/观点网
- 转述CME美联储观察 2026-12-10 06:20；美联储SEP 2026-12-09；会
- 前CME FedWatch Tool（12/08 04:45 CT）\n预期更新于 2026-12-10
+ ）。按CME FedWatch同样方法由CME 30天联邦基金期货（ZQ）计
+ 算的分档概率（terminal.kryptomagazin.cz，数据截至2026-12-11 10
+ :02 UTC＝北京18:02）：3月会后4.50%–4.75%（累计加息50bp）47
+ .1%，4.25%–4.50%（累计加息25bp）43.8%，4.00%–4.25%（维持）
+ 9.1%，无降息分档；累计加息50bp略领先。新闻转述CME“美
+ 联储观察”（财联社/大河财立方 北京12/11 06:18）：到明
+ 年3月维持利率不变10.5%，累计加息25bp 44.2%，累计加息50bp
+  45.3%。上一版记录：FXBus/观点网（北京12/10 06:20）维持7.0
+ %、累计加25bp 38.9%、累计加50bp 54.2%。SEP（12/9）联邦基金
+ 利率中位数2027年末4.6%，对应2027年再加息约两次。CME FedW
+ atch官方工具仍屏蔽本机访问。3/17 14:00 ET公布\n预期来源:
+  terminal.kryptomagazin.cz CME FedWatch（ZQ期货，2026-12-11 10:02 UTC
+ ）；财联社/大河财立方 2026-12-11 06:18；美联储SEP 2026-12-09
+ \n预期更新于 2026-12-11
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:美联储主席新闻发布会(3月FOMC)
 DTSTART;TZID=Asia/Shanghai:20270318T023000
 DTEND;TZID=Asia/Shanghai:20270318T033000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:fomc-pc-20270317@investing
 DESCRIPTION:美东时间: 2027-03-17 14:30 ET\n北京时间: 2027-03-18 02
  :30\n按惯例声明后30分钟举行\n来源: https://www.federalreserve.
  gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:FOMC4月利率决议/声明（会后为4月4.50%–4.75%约46.2%
- ，4.25%–4.50%约29.9%）
+SUMMARY:FOMC4月利率决议/声明（自当前区间起至4月：累计
+ 加50bp约46.0%，累计加25bp约32.7%，累计加75bp约15.1%，维持
+ 约6.2%；降息0%）
 DTSTART;TZID=Asia/Shanghai:20270429T020000
 DTEND;TZID=Asia/Shanghai:20270429T023000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:fomc-stmt-20270428@investing
 DESCRIPTION:美东时间: 2027-04-28 14:00 ET\n北京时间: 2027-04-29 02
  :00\n会议为两天，第二天14:00 ET发布声明。美联储2026-11-12
  宣布修订后的2027年暂定日程，4/27–28为常规议息会议\n
  来源: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n
  预期：美联储11/12宣布修订后的2027年FOMC暂定日程：4/27–
- 28为常规议息会议（声明于第二天发布，无SEP）。CME FedWa
- tch Tool（2026-12-08 04:45:23 CT，4月合约ZQJ7中价95.4975）：4月
- 会后概率4.50%–4.75% 46.2%（1 DAY 12/7为44.7%，1 WEEK 12/1为44.5%
- ）仍为众数，4.25%–4.50% 29.9%（1 DAY 31.0%，1 WEEK 28.7%）、4.
- 75%–5.00% 17.5%（1 DAY 16.9%，1 WEEK 19.5%）、4.00%–4.25% 5.6%（1
-  DAY 6.4%，1 WEEK 5.6%）、5.00%–5.25% 0.8%（1 DAY 1.0%，1 WEEK 1.7%
- ），3.75%–4.00%为0.0%。较本日历上一版（12/7 04:45 CT，中
- 价95.5075：4.50%–4.75% 45.0%、4.25%–4.50% 31.9%、4.75%–5.00% 15.
- 7%、4.00%–4.25% 6.6%、5.00%–5.25% 0.8%）相比，众数区间升1.2
- 个百分点至46.2%，4.25%–4.50%降至29.9%，4.75%–5.00%升至17.5%
- ，4.00%–4.25%降至5.6%，5.00%–5.25%仍为0.8%。当前目标区间4
- .00%–4.25%（12/9以12-0投票加息25bp）；上述概率为12/9决议
- 前的读数，本次未能取得决议后的CME FedWatch官方工具4月
- 分档数据（官网屏蔽本机访问），新闻转述亦未给出4月
- 数字，故概率暂未刷新。4/28 14:00 ET公布\n预期来源: 美联
- 储官网新闻稿2026-11-12；CME FedWatch Tool（12/08 04:45 CT）2026-1
- 2-08查\n预期更新于 2026-12-10
+ 28为常规议息会议（声明于第二天发布，无SEP）。当前目
+ 标区间4.00%–4.25%（12/9以12-0投票加息25bp）。本次取得决
+ 议后的4月分档读数：按CME FedWatch同样方法由CME 30天联邦
+ 基金期货（ZQ）计算（terminal.kryptomagazin.cz，数据截至2026-
+ 12-11 10:02 UTC＝北京18:02）：4月会后4.50%–4.75%（累计加息5
+ 0bp）46.0%为众数，4.25%–4.50%（累计加息25bp）32.7%，4.75%–
+ 5.00%（累计加息75bp）15.1%，4.00%–4.25%（维持）6.2%，无降
+ 息分档。新闻转述未给出4月数字；CME FedWatch官方工具仍
+ 屏蔽本机访问。决议前记录——CME FedWatch Tool（2026-12-08 0
+ 4:45:23 CT，当时区间3.75%–4.00%）：4月会后4.50%–4.75% 46.2%
+ 、4.25%–4.50% 29.9%、4.75%–5.00% 17.5%、4.00%–4.25% 5.6%、5.00%
+ –5.25% 0.8%。4/28 14:00 ET公布\n预期来源: terminal.kryptomagazin.
+ cz CME FedWatch（ZQ期货，2026-12-11 10:02 UTC）2026-12-11查；美联
+ 储官网新闻稿2026-11-12；决议前CME FedWatch Tool（12/08 04:45 CT
+ ）\n预期更新于 2026-12-11
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:美联储主席新闻发布会(4月FOMC)
 DTSTART;TZID=Asia/Shanghai:20270429T023000
 DTEND;TZID=Asia/Shanghai:20270429T033000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:fomc-pc-20270428@investing
 DESCRIPTION:美东时间: 2027-04-28 14:30 ET\n北京时间: 2027-04-29 02
  :30\n按惯例声明后30分钟举行\n来源: https://www.federalreserve.
@@ -960,7 +957,7 @@ BEGIN:VEVENT
 SUMMARY:FOMC10月会议纪要
 DTSTART;TZID=Asia/Shanghai:20261119T030000
 DTEND;TZID=Asia/Shanghai:20261119T033000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:fomc-min-20261118@investing
 DESCRIPTION:美东时间: 2026-11-18 14:00 ET\n北京时间: 2026-11-19 03
  :00\n美联储官网货币政策页Upcoming Dates已正式列出该发布
@@ -971,7 +968,7 @@ BEGIN:VEVENT
 SUMMARY:FOMC12月会议纪要
 DTSTART;TZID=Asia/Shanghai:20261231T030000
 DTEND;TZID=Asia/Shanghai:20261231T033000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:fomc-min-20261230@investing
 DESCRIPTION:美东时间: 2026-12-30 14:00 ET\n北京时间: 2026-12-31 03
  :00\n美联储官网货币政策页Upcoming Dates已正式列出该发布
@@ -982,7 +979,7 @@ BEGIN:VEVENT
 SUMMARY:FOMC1月会议纪要
 DTSTART;TZID=Asia/Shanghai:20270218T030000
 DTEND;TZID=Asia/Shanghai:20270218T033000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:fomc-min-20270217@investing
 DESCRIPTION:美东时间: 2027-02-17 14:00 ET\n北京时间: 2027-02-18 03
  :00\n美联储官网货币政策页Upcoming Dates已正式列出该发布
@@ -993,7 +990,7 @@ BEGIN:VEVENT
 SUMMARY:(预计) FOMC3月会议纪要
 DTSTART;TZID=Asia/Shanghai:20270408T020000
 DTEND;TZID=Asia/Shanghai:20270408T023000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:fomc-min-20270407@investing
 DESCRIPTION:美东时间: 2027-04-07 14:00 ET\n北京时间: 2027-04-08 02
  :00\n预计：按会后三周惯例推算（3/17决议后第三周周三
@@ -1005,7 +1002,7 @@ BEGIN:VEVENT
 SUMMARY:美股休市（感恩节）
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:nyse-closed-20261126@investing
 DESCRIPTION:来源: https://www.nyse.com/markets/hours-calendars
 TRANSP:TRANSPARENT
@@ -1014,7 +1011,7 @@ BEGIN:VEVENT
 SUMMARY:美股休市（圣诞节）
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:nyse-closed-20261225@investing
 DESCRIPTION:来源: https://www.nyse.com/markets/hours-calendars
 TRANSP:TRANSPARENT
@@ -1023,7 +1020,7 @@ BEGIN:VEVENT
 SUMMARY:美股休市（元旦）
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:nyse-closed-20270101@investing
 DESCRIPTION:来源: https://www.nyse.com/markets/hours-calendars
 TRANSP:TRANSPARENT
@@ -1032,7 +1029,7 @@ BEGIN:VEVENT
 SUMMARY:美股休市（马丁路德金纪念日）
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:nyse-closed-20270118@investing
 DESCRIPTION:来源: https://www.nyse.com/markets/hours-calendars
 TRANSP:TRANSPARENT
@@ -1041,7 +1038,7 @@ BEGIN:VEVENT
 SUMMARY:美股休市（总统日）
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:nyse-closed-20270215@investing
 DESCRIPTION:来源: https://www.nyse.com/markets/hours-calendars
 TRANSP:TRANSPARENT
@@ -1050,7 +1047,7 @@ BEGIN:VEVENT
 SUMMARY:美股休市（耶稣受难日）
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:nyse-closed-20270326@investing
 DESCRIPTION:来源: https://www.nyse.com/markets/hours-calendars
 TRANSP:TRANSPARENT
@@ -1059,7 +1056,7 @@ BEGIN:VEVENT
 SUMMARY:美股提前收盘13:00 ET（感恩节次日）
 DTSTART;TZID=Asia/Shanghai:20261128T020000
 DTEND;TZID=Asia/Shanghai:20261128T021500
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:nyse-early-20261127@investing
 DESCRIPTION:美东时间: 2026-11-27 13:00 ET\n北京时间: 2026-11-28 02
  :00\nNYSE 13:00 ET 提前收盘（期权13:15）\n来源: https://www.nyse
@@ -1069,7 +1066,7 @@ BEGIN:VEVENT
 SUMMARY:美股提前收盘13:00 ET（平安夜）
 DTSTART;TZID=Asia/Shanghai:20261225T020000
 DTEND;TZID=Asia/Shanghai:20261225T021500
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:nyse-early-20261224@investing
 DESCRIPTION:美东时间: 2026-12-24 13:00 ET\n北京时间: 2026-12-25 02
  :00\nNYSE 13:00 ET 提前收盘（期权13:15）\n来源: https://www.nyse
@@ -1080,7 +1077,7 @@ SUMMARY:苹果财报 FY26Q4（盘后）（实际EPS $2.10/营收$1144.8亿
  ；预期$1.99/$1134亿）
 DTSTART;TZID=Asia/Shanghai:20261103T053000
 DTEND;TZID=Asia/Shanghai:20261103T063000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:er-aapl-20261102@investing
 DESCRIPTION:美东时间: 2026-11-02 16:30 ET\n北京时间: 2026-11-03 05
  :30\n公司已确认：财报16:30 ET发布，电话会17:00 ET\n来源: h
@@ -1097,7 +1094,7 @@ SUMMARY:AMD财报 Q3（盘后）（实际EPS $2.09/营收$133.8亿；预
  期$1.95/$130.9亿）
 DTSTART;TZID=Asia/Shanghai:20261104T060000
 DTEND;TZID=Asia/Shanghai:20261104T070000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:er-amd-20261103@investing
 DESCRIPTION:美东时间: 2026-11-03 17:00 ET\n北京时间: 2026-11-04 06
  :00\n公司已确认：盘后发布，电话会17:00 ET（所示时间为
@@ -1116,7 +1113,7 @@ SUMMARY:英伟达财报 FY27Q3（盘后）（实际调整后EPS $2.68/营
  收$1158亿；预期约$2.47/$1087–1093亿）
 DTSTART;TZID=Asia/Shanghai:20261118T052000
 DTEND;TZID=Asia/Shanghai:20261118T062000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:er-nvda-20261117@investing
 DESCRIPTION:美东时间: 2026-11-17 16:20 ET\n北京时间: 2026-11-18 05
  :20\n公司已确认：约16:20 ET发布，电话会17:00 ET\n来源: http
@@ -1142,7 +1139,7 @@ SUMMARY:博通财报 FY26Q4（盘后）（实际非GAAP EPS $3.91/营收$3
  54.4亿；预期约$3.83/$348.9亿）
 DTSTART;TZID=Asia/Shanghai:20261210T060000
 DTEND;TZID=Asia/Shanghai:20261210T070000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:er-avgo-20261209@investing
 DESCRIPTION:美东时间: 2026-12-09 17:00 ET\n北京时间: 2026-12-10 06
  :00\n公司已确认（2026-11-09官方新闻稿）：12/9美股收盘后
@@ -1171,11 +1168,11 @@ DESCRIPTION:美东时间: 2026-12-09 17:00 ET\n北京时间: 2026-12-10 06
  26-12-05查\n预期更新于 2026-12-10
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:美光财报 FY27Q1（盘后）（预期EPS约$38.26/营收约$619
- .2亿）
+SUMMARY:美光财报 FY27Q1（盘后）（预期EPS约$38.28/营收约$619
+ .4亿）
 DTSTART;TZID=Asia/Shanghai:20261218T053000
 DTEND;TZID=Asia/Shanghai:20261218T063000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:er-mu-20261217@investing
 DESCRIPTION:美东时间: 2026-12-17 16:30 ET\n北京时间: 2026-12-18 05
  :30\n公司已确认（2026-11-19官方新闻稿）：电话会14:30 MT/16
@@ -1184,23 +1181,23 @@ DESCRIPTION:美东时间: 2026-12-17 16:30 ET\n北京时间: 2026-12-18 05
  o-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx\n
  预期：公司已确认（2026-11-19官方新闻稿）：12/17举行FY27Q
  1财报电话会，14:30 MT/16:30 ET（盘后）；近年财报通常在
- 美股收盘后、电话会前发布。一致预期（Yahoo Finance，12/7
- 查阅，行情截至12/4收盘）：营收约$619.2亿（33位分析师
- ，区间$596.8–648.3亿），EPS约$38.26（29位，区间$37.68–40.2
- 0；7日前为$38.25，30日前为$38.29）。公司指引营收$615亿±1
- 5亿，非GAAP EPS $38.15±1.00，非GAAP毛利率约86.25%。较本日历
- 12/5记录（营收约$616.9亿、34位、区间$580.6–648.3亿；EPS约
- $38.19、区间$35.85–40.20）营收与EPS均上修，营收分析师由
- 34位减至33位，两端低值均上移。\n预期来源: Micron IR新闻
- 稿2026-11-19；Yahoo Finance Analysis 2026-12-07查\n预期更新于 2026
- -12-07
+ 美股收盘后、电话会前发布。Yahoo Finance仍列财报日12/17/2
+ 026（非est.）。一致预期（Yahoo Finance，12/11查阅）：营收
+ 约$619.4亿（33位分析师，区间$596.8–648.3亿），EPS约$38.28
+ （29位，区间$37.68–40.20；7日前为$38.19，30日前为$38.29）
+ 。公司指引营收$615亿±15亿，非GAAP EPS $38.15±1.00，非GAAP
+ 毛利率约86.25%。较本日历上一版（12/7查阅：营收约$619.2
+ 亿；EPS约$38.26）营收共识微升约0.2亿美元、EPS微升0.02美
+ 元，分析师数与区间不变。Benzinga预览（12/10）称街市预
+ 期营收约$618亿\n预期来源: Micron IR新闻稿2026-11-19；Yahoo Fi
+ nance Analysis 2026-12-11查\n预期更新于 2026-12-11
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:摩根大通财报 Q4（盘前）（预期EPS约$5.84/营收约$51
  0.6亿）
 DTSTART;TZID=Asia/Shanghai:20270114T194500
 DTEND;TZID=Asia/Shanghai:20270114T213000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:er-jpm-20270114@investing
 DESCRIPTION:美东时间: 2027-01-14 06:45 ET\n北京时间: 2027-01-14 19
  :45\n公司已确认：约06:45 ET发布，电话会08:30 ET\n来源: http
@@ -1218,7 +1215,7 @@ SUMMARY:摩根士丹利财报 Q4（盘前）（预期EPS约$2.90/营收约
  $202.8亿）
 DTSTART;TZID=Asia/Shanghai:20270114T203000
 DTEND;TZID=Asia/Shanghai:20270114T223000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:er-ms-20270114@investing
 DESCRIPTION:美东时间: 2027-01-14 07:30 ET\n北京时间: 2027-01-14 20
  :30\n公司已确认（2026-02-19官方新闻稿）：约07:30 ET发布202
@@ -1240,7 +1237,7 @@ SUMMARY:高盛财报 Q4（盘前）（预期EPS约$15.72/营收约$177.8
  亿）
 DTSTART;TZID=Asia/Shanghai:20270119T203000
 DTEND;TZID=Asia/Shanghai:20270119T223000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:er-gs-20270119@investing
 DESCRIPTION:美东时间: 2027-01-19 07:30 ET\n北京时间: 2027-01-19 20
  :30\n公司已确认（2025-08-18官方新闻稿）：约07:30 ET发布新
@@ -1260,7 +1257,7 @@ SUMMARY:甲骨文财报 Q2 FY27（盘后）（预期EPS约$1.89/营收约$
  213.2亿）
 DTSTART;TZID=Asia/Shanghai:20261215T060000
 DTEND;TZID=Asia/Shanghai:20261215T070000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:er-orcl-20261214@investing
 DESCRIPTION:美东时间: 2026-12-14 17:00 ET\n北京时间: 2026-12-15 06
  :00\n公司已确认（2026-12-07官方新闻稿）：12/14美股收盘后
@@ -1283,7 +1280,7 @@ SUMMARY:(预计) 台积电财报（美股盘前）（预期EPS约$5.16；
  营收约1.71万亿新台币）
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:er-tsm-20270114@investing
 DESCRIPTION:公司尚未确认，日期为第三方财报日历预测，
  可能变动。注意：美东盘后≈北京时间次日早晨\n来源: h
@@ -1304,7 +1301,7 @@ SUMMARY:(预计) 奈飞财报（盘后）（预期EPS约$0.68/营收约$13
  4.5亿）
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:er-nflx-20270119@investing
 DESCRIPTION:公司尚未确认，日期为第三方财报日历预测，
  可能变动。注意：美东盘后≈北京时间次日早晨\n来源: h
@@ -1322,7 +1319,7 @@ SUMMARY:(预计) 微软财报（盘后）（预期EPS约$4.85/营收约$96
  7亿）
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:er-msft-20270127@investing
 DESCRIPTION:公司尚未确认，日期为第三方财报日历预测，
  可能变动。注意：美东盘后≈北京时间次日早晨\n来源: h
@@ -1341,7 +1338,7 @@ SUMMARY:(预计) 特斯拉财报（盘后）（预期EPS约$0.50/营收约
  $291.0亿）
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:er-tsla-20270127@investing
 DESCRIPTION:公司尚未确认，日期为第三方财报日历预测，
  可能变动。注意：美东盘后≈北京时间次日早晨\n来源: h
@@ -1361,7 +1358,7 @@ SUMMARY:(预计) Meta财报（盘后）（预期EPS约$8.31/营收约$751.
  8亿）
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:er-meta-20270127@investing
 DESCRIPTION:公司尚未确认，日期为第三方财报日历预测，
  可能变动。注意：美东盘后≈北京时间次日早晨\n来源: h
@@ -1379,7 +1376,7 @@ SUMMARY:(预计) 英特尔财报（盘后）（预期EPS约$0.25/营收约
  $156.2亿）
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:er-intc-20270128@investing
 DESCRIPTION:公司尚未确认，日期为第三方财报日历预测，
  可能变动。注意：美东盘后≈北京时间次日早晨\n来源: h
@@ -1399,7 +1396,7 @@ SUMMARY:(预计) 谷歌Alphabet财报（盘后）（预期EPS约$3.19/营
  收约$1423.1亿）
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:er-googl-20270203@investing
 DESCRIPTION:公司尚未确认，日期为第三方财报日历预测，
  可能变动。注意：美东盘后≈北京时间次日早晨\n来源: h
@@ -1418,7 +1415,7 @@ SUMMARY:(预计) 亚马逊财报（盘后）（预期EPS约$2.39/营收约
  $2449.8亿）
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:er-amzn-20270204@investing
 DESCRIPTION:公司尚未确认，日期为第三方财报日历预测，
  可能变动。注意：美东盘后≈北京时间次日早晨\n来源: h
@@ -1436,52 +1433,70 @@ BEGIN:VEVENT
 SUMMARY:美国初请失业金人数
 DTSTART;TZID=Asia/Shanghai:20261105T213000
 DTEND;TZID=Asia/Shanghai:20261105T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:claims-weekly-est@investing
 RRULE:FREQ=WEEKLY;UNTIL=20270311T133000Z;BYDAY=TH
 EXDATE;TZID=Asia/Shanghai:20261126T213000
 EXDATE;TZID=Asia/Shanghai:20261203T213000
 DESCRIPTION:美东时间: 每周四 08:30 ET（冬令时=北京21:30）\n
  美国劳工部(DOL)每周四08:30 ET发布；节假日可能调整\n感
- 恩节周已改为周三11/25发布；12/3当周改为单独事件，下
- 一期12/10\n来源: https://www.dol.gov/ui/data.pdf\n预期：12/3已公
- 布（截至11/28当周）：初请实际18.1万（预期约19.3万：CME 
- Econoday为19.3万，区间19.0–19.8万，TD Economics/Bloomberg 11/27
- 周表亦为19.3万；Myfxbook与Helious列19.5万，Econvitals列19.2万
- ；部分路透报道为19.5万，本日历沿用所存共识约19.3万；
- 前值上修至19.1万，原报18.9万），四周均值19.4万（较修
- 订后的前值减少2\,500；前值上修500至19.65万，原报19.6万
- ）；续请（截至11/21）173.0万（预期约172.0万，Econvitals；
- 前值下修至168.6万，原报169.7万），投保失业率1.1%持平（
- 前值未修订），四周均值172.525万（较修订后的前值增加3
- \,250；前值下修2\,750至172.2万，原报172.475万）。下一期12/
- 10 08:30 ET公布（覆盖截至12/5当周）；街市共识初请约18.9
- 万（前值18.1万：Myfxbook、TradingEconomics、for-ex.news与Market L
- ab Analytics一致；本日历12/4所记Myfxbook曾为约18.8万）。续
- 请（截至11/28当周）共识约173.2万（前值173.0万：for-ex.news
- 与Nowflation日历）。gov.house模型预测初请18.6万（80%区间17.
- 5–19.8万）。——DOL官网（USDL 26-1749-NAT）；12/7再核：Nowf
- lation、Finlogix、Helious、for-ex.news等多数来源初请共识仍约
- 18.9万，续请约173.2万（Nowflation）；Myfxbook日历现列初请19
- .0万、续请173.0万，未单独改写中枢。12/8再核：Myfxbook、f
- or-ex.news、Finviz、FXEmpire均列下一期初请共识190K（19.0万）
- ；CME Econoday列为192K（区间183K–222K）。本日历将12/10初请
- 街市共识由约18.9万改为约19.0万。续请（截至11/28当周）f
- or-ex.news与Myfxbook均列1730K（173.0万），由约173.2万改为约17
- 3.0万。gov.house模型预测初请仍为18.6万（80%区间17.5–19.8
- 万）。12/10再核：Finviz、Nowflation日历与FXEmpire均列12/10初
- 请共识191K（19.1万，前值181K），本日历将12/10初请街市共
- 识由约19.0万改为约19.1万；续请（截至11/28当周）Nowflation
- 日历与FXEmpire均列共识1720K（172.0万，前值1730K），由约173
- .0万改为约172.0万。赛前共识见Myfxbook、for-ex.news、Finviz、
- FXEmpire、CME Econoday 2026-12-08查；Finviz、Nowflation、FXEmpire 202
- 6-12-10查\n预期更新于 2026-12-10
+ 恩节周已改为周三11/25发布；12/3当周改为单独事件；12/10
+ 已公布实际值\n来源: https://www.dol.gov/ui/data.pdf\n预期：12/3
+ 已公布（截至11/28当周）：初请实际18.1万（预期约19.3万
+ ：CME Econoday为19.3万，区间19.0–19.8万，TD Economics/Bloomberg 
+ 11/27周表亦为19.3万；Myfxbook与Helious列19.5万，Econvitals列19.
+ 2万；部分路透报道为19.5万，本日历沿用所存共识约19.3
+ 万；前值上修至19.1万，原报18.9万），四周均值19.4万（
+ 较修订后的前值减少2\,500；前值上修500至19.65万，原报19.
+ 6万）；续请（截至11/21）173.0万（预期约172.0万，Econvitals
+ ；前值下修至168.6万，原报169.7万），投保失业率1.1%持平
+ （前值未修订），四周均值172.525万（较修订后的前值增
+ 加3\,250；前值下修2\,750至172.2万，原报172.475万）。下一
+ 期12/10 08:30 ET公布（覆盖截至12/5当周）；街市共识初请
+ 约18.9万（前值18.1万：Myfxbook、TradingEconomics、for-ex.news与M
+ arket Lab Analytics一致；本日历12/4所记Myfxbook曾为约18.8万）
+ 。续请（截至11/28当周）共识约173.2万（前值173.0万：for-e
+ x.news与Nowflation日历）。gov.house模型预测初请18.6万（80%区
+ 间17.5–19.8万）。——DOL官网（USDL 26-1749-NAT）；12/7再核
+ ：Nowflation、Finlogix、Helious、for-ex.news等多数来源初请共
+ 识仍约18.9万，续请约173.2万（Nowflation）；Myfxbook日历现
+ 列初请19.0万、续请173.0万，未单独改写中枢。12/8再核：M
+ yfxbook、for-ex.news、Finviz、FXEmpire均列下一期初请共识190K
+ （19.0万）；CME Econoday列为192K（区间183K–222K）。本日历
+ 将12/10初请街市共识由约18.9万改为约19.0万。续请（截至1
+ 1/28当周）for-ex.news与Myfxbook均列1730K（173.0万），由约173.2
+ 万改为约173.0万。gov.house模型预测初请仍为18.6万（80%区
+ 间17.5–19.8万）。12/10再核：Finviz、Nowflation日历与FXEmpire
+ 均列12/10初请共识191K（19.1万，前值181K），本日历将12/10
+ 初请街市共识由约19.0万改为约19.1万；续请（截至11/28当
+ 周）Nowflation日历与FXEmpire均列共识1720K（172.0万，前值1730
+ K），由约173.0万改为约172.0万。赛前共识见Myfxbook、for-ex.
+ news、Finviz、FXEmpire、CME Econoday 2026-12-08查；Finviz、Nowflatio
+ n、FXEmpire 2026-12-10查。12/10已公布（截至12/5当周，08:30 ET
+ ，北京12/10 21:30）：初请季调19.3万，较前值未修订的18.1
+ 万增加1.2万，略高于赛前共识约19.1万（本日历所存：Finv
+ iz、Nowflation、FXEmpire；Reuters调查亦为19.1万，Trading Economic
+ s共识栏亦为191K）；前值未修订。四周均值19.175万，较前
+ 值未修订的19.4万减少2\,250。续请（截至11/28当周，投保
+ 失业人数）166.1万，较前值下修后的171.2万减少5.1万，为2
+ 023年11月第三周以来最低，低于共识约172.0万（本日历所
+ 存；Trading Economics共识栏亦为1720K）；前值由173.0万下修1.
+ 8万至171.2万。投保失业率1.1%，与前周未修订值持平。续
+ 请四周均值171.275万，较前值下修后的172.075万减少8\,000；
+ 前值由172.525万下修4\,500至172.075万。下一期12/17 08:30 ET（
+ 北京12/17 21:30）公布（覆盖截至12/12当周）：for-ex.news与FX
+ Empire所列初请预期190K（19.0万，前值193K），续请（截至12
+ /5当周）预期1673K（167.3万，前值1661K）；Trading Economics自
+ 身预测亦为190.0K/1673.0K，其共识栏尚未列出；Finviz下周日
+ 历预期栏为空。来源：DOL官网新闻稿（12/10）、FRED发布
+ 表、Reuters、Trading Economics；下一期预期见for-ex.news、FXEmpi
+ re 2026-12-11查\n预期更新于 2026-12-11
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:美国初请失业金人数
 DTSTART;TZID=Asia/Shanghai:20270318T203000
 DTEND;TZID=Asia/Shanghai:20270318T210000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:claims-weekly-edt@investing
 RRULE:FREQ=WEEKLY;UNTIL=20270325T123000Z;BYDAY=TH
 DESCRIPTION:美东时间: 每周四 08:30 ET（夏令时=北京20:30）\n
@@ -1493,7 +1508,7 @@ SUMMARY:美国初请失业金人数（感恩节提前至周三）（实际
  18.9万；预期20.0万）
 DTSTART;TZID=Asia/Shanghai:20261125T213000
 DTEND;TZID=Asia/Shanghai:20261125T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:claims-20261125@investing
 DESCRIPTION:美东时间: 2026-11-25 08:30 ET\n北京时间: 2026-11-25 21
  :30\nFRED发布日历（Unemployment Insurance Weekly Claims，rid=180；
@@ -1517,7 +1532,7 @@ BEGIN:VEVENT
 SUMMARY:美国初请失业金人数（实际18.1万；预期19.3万）
 DTSTART;TZID=Asia/Shanghai:20261203T213000
 DTEND;TZID=Asia/Shanghai:20261203T220000
-DTSTAMP:20261210T110000Z
+DTSTAMP:20261211T110000Z
 UID:claims-20261203@investing
 DESCRIPTION:美东时间: 2026-12-03 08:30 ET\n北京时间: 2026-12-03 21
  :30\n常规周四08:30 ET发布（覆盖截至11/28当周）。该日已
