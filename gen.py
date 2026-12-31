@@ -58,9 +58,9 @@ for d,nm in [((2026,12,9),"12月"),((2027,1,27),"1月"),((2027,3,17),"3月"),((2
     T("FOMC","fomc-pc-%04d%02d%02d"%d+"@investing",f"美联储主席新闻发布会({nm}FOMC)",d,(14,30),FED,"按惯例声明后30分钟举行",dur=60)
 for d,nm in [((2026,11,18),"10月"),((2026,12,30),"12月"),((2027,2,17),"1月")]:
     T("FOMC","fomc-min-%04d%02d%02d"%d+"@investing",f"FOMC{nm}会议纪要",d,(14,0),FED,"美联储官网货币政策页Upcoming Dates已正式列出该发布日，14:00 ET（https://www.federalreserve.gov/monetarypolicy.htm）")
-T("FOMC","fomc-min-20270407@investing","(预计) FOMC3月会议纪要",(2027,4,7),(14,0),FED,"预计：按会后三周惯例推算（3/17决议后第三周周三）；美联储官网Upcoming Dates目前仅正式列出至2/17的1月会议纪要")
+T("FOMC","fomc-min-20270407@investing","FOMC3月会议纪要",(2027,4,7),(14,0),FED,"美联储官网货币政策页Upcoming Dates已正式列出该发布日，14:00 ET（https://www.federalreserve.gov/monetarypolicy.htm，2026-12-31查）")
 # holidays
-for d,n in [((2026,11,26),"感恩节"),((2026,12,25),"圣诞节"),((2027,1,1),"元旦"),((2027,1,18),"马丁路德金纪念日"),((2027,2,15),"总统日"),((2027,3,26),"耶稣受难日")]:
+for d,n in [((2026,11,26),"感恩节"),((2026,12,25),"圣诞节"),((2027,1,1),"元旦"),((2027,1,18),"马丁路德金纪念日"),((2027,2,15),"总统日"),((2027,3,26),"耶稣受难日"),((2027,5,31),"阵亡将士纪念日")]:
     A("休市","nyse-closed-%04d%02d%02d"%d+"@investing",f"美股休市（{n}）",d,NYSE)
 for d,n in [((2026,11,27),"感恩节次日"),((2026,12,24),"平安夜")]:
     T("休市","nyse-early-%04d%02d%02d"%d+"@investing",f"美股提前收盘13:00 ET（{n}）",d,(13,0),NYSE,"NYSE 13:00 ET 提前收盘（期权13:15）",dur=15)
@@ -196,6 +196,27 @@ EXP={
 "er-rklb-20270225@investing":('（预期EPS约-$0.03/营收约$2.82亿）', '公司尚未确认财报日，第三方日历（Yahoo Finance、FN2、earningscountdown）预计2/25盘后。一致预期（Yahoo Finance Analysis，12/24查阅）：营收约$2.82亿（18位分析师，区间$2.77–2.94亿），EPS约-$0.03（13位，区间-$0.07–0.03；7日前与30日前均为-$0.03）。', 'Yahoo Finance Analysis、FN2、earningscountdown.com 2026-12-24查'),
 }
 CLAIMS_EXP='12/3已公布（截至11/28当周）：初请实际18.1万（预期约19.3万：CME Econoday为19.3万，区间19.0–19.8万，TD Economics/Bloomberg 11/27周表亦为19.3万；Myfxbook与Helious列19.5万，Econvitals列19.2万；部分路透报道为19.5万，本日历沿用所存共识约19.3万；前值上修至19.1万，原报18.9万），四周均值19.4万（较修订后的前值减少2,500；前值上修500至19.65万，原报19.6万）；续请（截至11/21）173.0万（预期约172.0万，Econvitals；前值下修至168.6万，原报169.7万），投保失业率1.1%持平（前值未修订），四周均值172.525万（较修订后的前值增加3,250；前值下修2,750至172.2万，原报172.475万）。下一期12/10 08:30 ET公布（覆盖截至12/5当周）；街市共识初请约18.9万（前值18.1万：Myfxbook、TradingEconomics、for-ex.news与Market Lab Analytics一致；本日历12/4所记Myfxbook曾为约18.8万）。续请（截至11/28当周）共识约173.2万（前值173.0万：for-ex.news与Nowflation日历）。gov.house模型预测初请18.6万（80%区间17.5–19.8万）。——DOL官网（USDL 26-1749-NAT）；12/7再核：Nowflation、Finlogix、Helious、for-ex.news等多数来源初请共识仍约18.9万，续请约173.2万（Nowflation）；Myfxbook日历现列初请19.0万、续请173.0万，未单独改写中枢。12/8再核：Myfxbook、for-ex.news、Finviz、FXEmpire均列下一期初请共识190K（19.0万）；CME Econoday列为192K（区间183K–222K）。本日历将12/10初请街市共识由约18.9万改为约19.0万。续请（截至11/28当周）for-ex.news与Myfxbook均列1730K（173.0万），由约173.2万改为约173.0万。gov.house模型预测初请仍为18.6万（80%区间17.5–19.8万）。12/10再核：Finviz、Nowflation日历与FXEmpire均列12/10初请共识191K（19.1万，前值181K），本日历将12/10初请街市共识由约19.0万改为约19.1万；续请（截至11/28当周）Nowflation日历与FXEmpire均列共识1720K（172.0万，前值1730K），由约173.0万改为约172.0万。赛前共识见Myfxbook、for-ex.news、Finviz、FXEmpire、CME Econoday 2026-12-08查；Finviz、Nowflation、FXEmpire 2026-12-10查。12/10已公布（截至12/5当周，08:30 ET，北京12/10 21:30）：初请季调19.3万，较前值未修订的18.1万增加1.2万，略高于赛前共识约19.1万（本日历所存：Finviz、Nowflation、FXEmpire；Reuters调查亦为19.1万，Trading Economics共识栏亦为191K）；前值未修订。四周均值19.175万，较前值未修订的19.4万减少2,250。续请（截至11/28当周，投保失业人数）166.1万，较前值下修后的171.2万减少5.1万，为2023年11月第三周以来最低，低于共识约172.0万（本日历所存；Trading Economics共识栏亦为1720K）；前值由173.0万下修1.8万至171.2万。投保失业率1.1%，与前周未修订值持平。续请四周均值171.275万，较前值下修后的172.075万减少8,000；前值由172.525万下修4,500至172.075万。下一期12/17 08:30 ET（北京12/17 21:30）公布（覆盖截至12/12当周）：for-ex.news与FXEmpire所列初请预期190K（19.0万，前值193K），续请（截至12/5当周）预期1673K（167.3万，前值1661K）；Trading Economics自身预测亦为190.0K/1673.0K，其共识栏尚未列出；Finviz下周日历预期栏为空。来源：DOL官网新闻稿（12/10）、FRED发布表、Reuters、Trading Economics；下一期预期见for-ex.news、FXEmpire 2026-12-11查。12/15再核：12/17 08:30 ET（北京12/17 21:30）初请（截至12/12当周）街市共识——Trading Economics共识栏194K、Finviz预期栏194K（12/14为190K）、FXEmpire 194K（12/14为190K）、for-ex.news 194K（12/11为190K）；CME Econoday共识195K（区间190K–200K）；Trading Economics自身预测（TEForecast）190.0K。多数来源已由190K上修至194K，本日历将12/17初请街市共识由约19.0万改为约19.4万；续请（截至12/5当周）FXEmpire、for-ex.news均列1673K（167.3万），Finviz与Trading Economics的TEForecast亦为1673.0K，维持约167.3万。12/15查阅。12/17已公布（截至12/12当周，08:30 ET，北京12/17 21:30）：初请季调18.1万，较前值上修后的19.5万减少1.4万（前值由19.3万上修0.2万至19.5万），低于赛前共识约19.4万（本日历所存：Trading Economics共识栏、Finviz、FXEmpire、for-ex.news均194K）；其他调查：Reuters调查预期19.5万，Trading Economics称市场预期19.5万，Action Economics调查预期19.2万。为2026年内低点之一（与11/28当周持平），Reuters称降至57年多来最低；Reuters并提到假期因素及至少17个州失业保险系统遭网络攻击可能夸大了降幅。四周均值18.7万，较前值上修后的19.225万减少5,250（前值均值由19.175万上修500至19.225万）。续请（截至12/5当周，投保失业人数）168.3万，较前值下修后的165.3万增加3.0万（前值由166.1万下修0.8万至165.3万），高于共识约167.3万（本日历所存：FXEmpire、for-ex.news）；投保失业率1.1%持平；续请四周均值168.4万（前值171.1万）。下一期12/24 08:30 ET（北京12/24 21:30）公布（覆盖截至12/19当周）：FXEmpire、for-ex.news均列初请预期188K（18.8万，前值181K），续请（截至12/12当周）预期1695K（169.5万，前值1683K）；搜索结果中TipRanks、CoinUnited亦列12/24初请预期188K；Finviz与Nowflation的12/24预期栏仍为空。来源：DOL新闻稿（经forth.news转载）、Haver Analytics、Reuters（investing.com转载）、RTTNews、Trading Economics、Finviz、FXEmpire、for-ex.news 2026-12-18查12/19再核：下一期12/24 08:30 ET（北京12/24 21:30）初请（覆盖截至12/19当周）预期——FXEmpire、for-ex.news均由188K上修至190K（19.0万，前值181K），Trading Economics共识栏亦列出190K（其自身预测TEForecast 188.0K），Finviz的TEForecast栏为188.0K（预期栏为空）。本日历据此将12/24初请街市共识由约18.8万改为约19.0万。续请（截至12/12当周）预期：FXEmpire、for-ex.news均仍为1695K（169.5万，前值1683K），Finviz TEForecast亦为1695.0K，维持约169.5万。来源：FXEmpire、for-ex.news、Trading Economics、Finviz 2026-12-19查。12/23再核：因白宫2026-12-11行政令关闭12/24联邦部门，截至12/19当周数据提前至12/23 08:30 ET（北京21:30）公布并单列claims-20261223事件；初请预期仍约19.0万（TE/MarketWatch/Helious），续请TEForecast仍约169.5万。12/23已公布（截至12/19当周，周三08:30 ET，详见claims-20261223事件）：初请季调18.1万，与前值未修订的18.1万持平，低于预期约19.0万；四周均值18.45万（前值18.7万）。续请（截至12/12当周）165.2万，较前值下修后的167.1万减少1.9万（前值由168.3万下修至167.1万）；投保失业率1.1%。下一期12/31（周四）08:30 ET（北京12/31 21:30）公布（覆盖截至12/26当周）：FRED发布日历、Trading Economics、Finviz、Helious、Nowflation均列周四12/31，未见假期调整。初请预期约19.0万（Nowflation共识190K，前值181K；Trading Economics共识栏为空，其自身预测TEForecast 190.0K）；续请（截至12/19当周）预期约169.8万（Nowflation共识1,698，前值1,652；TEForecast 1698.0K）。来源：DOL新闻稿（2026-12-23）、FRED发布日历、Trading Economics、Finviz、Helious、Nowflation 2026-12-24查。12/25再核：下一期仍为周四12/31 08:30 ET（北京12/31 21:30），覆盖截至12/26当周。初请街市共识由约19.0万改为约18.5万：Trading Economics共识栏现列185K（其自身预测TEForecast仍为190.0K），Nowflation共识由190K改为185K（前值181K），Helious共识预测185K，for-ex.news共识预测185K。FXEmpire下一期预测栏仍写“Forecast not out yet”。续请（截至12/19当周）预期仍约169.8万（Nowflation共识1,698，前值1,652；Trading Economics共识栏为空，TEForecast 1698.0K）。来源：Trading Economics、Nowflation、Helious、for-ex.news、FXEmpire 2026-12-25查。12/29再核：下一期仍为周四12/31 08:30 ET（北京12/31 21:30），覆盖截至12/26当周。初请街市共识仍约18.5万（Trading Economics共识栏、Finviz、Helious、Nowflation均185K；Trading Economics自身预测TEForecast 187.0K）。续请（截至12/19当周）预期由约169.8万改为约165.8万：此前续请预期的来源Nowflation日历Consensus栏由1,698改为1,658 K（前值1,652 K）；该数值与Trading Economics自身预测TEForecast 1658.0K相同，Trading Economics续请共识栏、Finviz与Helious续请预期栏仍为空，尚无其他独立来源佐证。来源：Nowflation、Trading Economics、Finviz、Helious 2026-12-29查。'
+# 2026-12-31 updates
+_earn_upd={
+"er-tsla-20270127@investing":("291.3亿","291.4亿","29.14B","29,135,453,040",30,"0.50"),
+"er-googl-20270203@investing":("1422.6亿","1422.7亿","142.27B","142,267,751,210",39,"3.19"),
+"er-amzn-20270204@investing":("2449.8亿","2449.9亿","244.99B","244,994,256,280",48,"2.39"),
+}
+for _u,(_old,_new,_y,_raw,_n,_eps) in _earn_upd.items():
+ _suf,_txt,_src=EXP[_u]
+ assert _old in _suf
+ _suf=_suf.replace(_old,_new)
+ _extra="12/31再核：Yahoo Finance Analysis（2026-12-31查阅）当前季度一致预期营收约$"+_new+"（"+str(_n)+"位分析师；Yahoo显示"+_y+"，原始值"+_raw+"），由此前日历所存约$"+_old+"调整；EPS仍约$"+_eps+"。公司仍未确认财报日，Wall Street Horizon（2026-12-31）仍为UNCONFIRMED、盘后。"
+ EXP[_u]=(_suf,_txt+_extra,_src+"；Yahoo Finance Analysis、Wall Street Horizon 2026-12-31再查")
+ _earn_key=_u
+ EXP_UPDATED[_u]="2026-12-31"
+
+EXP["jolts-20270105@investing"]=("（预期约775万）","2026年11月JOLTS职位空缺：街市共识约775万（Trading Economics共识栏、Helious Forecast均为7.75M），前值773.9万（2026年10月，Helious显示7.74M）。Trading Economics自身预测TEForecast为7.3M，Nowflation列7.3M，与街市共识不同，未采用。","Trading Economics共识栏、Helious 2026-12-31查（https://tradingeconomics.com/united-states/job-offers ; https://helious.io/calendar/2027-w01）")
+EXP["ismm-20270105@investing"]=("（预期约55.1）","2026年12月ISM制造业PMI：街市共识约55.1（Trading Economics共识栏、Helious Forecast均为55.1），前值55.4（2026年11月）。Trading Economics自身预测TEForecast与Nowflation均为55.5，未采用。","Trading Economics共识栏、Helious 2026-12-31查（https://tradingeconomics.com/united-states/business-confidence ; https://helious.io/calendar/2027-w01）")
+EXP["nfp-20270108@investing"]=("（预期失业率4.1%；非农及平均时薪预期暂无）","2026年12月非农就业报告：失业率街市共识4.1%（Trading Economics共识栏），前值4.0%（2026年11月）。非农新增就业人数（前值-0.6万）及平均时薪（前值环比+0.2%、同比+3.0%）街市共识暂无；Nowflation所列非农+2.5万未采用。","Trading Economics共识栏2026-12-31查（https://tradingeconomics.com/united-states/unemployment-rate）；交叉核对Finviz、Helious、Nowflation 2026-12-31")
+for _u in ["jolts-20270105@investing","ismm-20270105@investing","nfp-20270108@investing"]:
+ EXP_UPDATED[_u]="2026-12-31"
+
 def addexp(uid,title,desc,cat):
     if uid in EXP:
         suf,txt,src=EXP[uid]
@@ -207,8 +228,9 @@ def addexp(uid,title,desc,cat):
 cal=Calendar(); cal.add("prodid","-//Investing//sherlock//CN"); cal.add("version","2.0"); cal.add("calscale","GREGORIAN")
 cal.add("x-wr-calname","Investing"); cal.add("x-wr-timezone","Asia/Shanghai")
 stamp=datetime(2026,12,29,10,51,tzinfo=ZoneInfo("UTC"))
+UPDATED_20261231={"nyse-closed-20270531@investing","fomc-min-20270407@investing","er-tsla-20270127@investing","er-googl-20270203@investing","er-amzn-20270204@investing","jolts-20270105@investing","ismm-20270105@investing","nfp-20270108@investing"}
 def mk(uid,title,s,e,desc,allday):
-    x=Event(); x.add("uid",uid); x.add("dtstamp",stamp); x.add("summary",title); x.add("dtstart",s); x.add("dtend",e); x.add("description",desc)
+    x=Event(); x.add("uid",uid); x.add("dtstamp",datetime(2026,12,31,10,55,tzinfo=ZoneInfo("UTC")) if uid in UPDATED_20261231 else stamp); x.add("summary",title); x.add("dtstart",s); x.add("dtend",e); x.add("description",desc)
     if allday: x.add("transp","TRANSPARENT")
     return x
 for c,u,t,s,e,d,a in ev:

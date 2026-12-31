@@ -246,14 +246,21 @@ DESCRIPTION:美东时间: 2026-12-04 08:30 ET\n北京时间: 2026-12-04 21
  更新于 2026-12-05
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:美国12月非农就业报告
+SUMMARY:美国12月非农就业报告（预期失业率4.1%；非农及平
+ 均时薪预期暂无）
 DTSTART;TZID=Asia/Shanghai:20270108T213000
 DTEND;TZID=Asia/Shanghai:20270108T220000
-DTSTAMP:20261229T105100Z
+DTSTAMP:20261231T105500Z
 UID:nfp-20270108@investing
 DESCRIPTION:美东时间: 2027-01-08 08:30 ET\n北京时间: 2027-01-08 21
- :30\n来源: https://www.bls.gov/schedule/2027/home.htm\n预期：暂无
- （临近时更新）
+ :30\n来源: https://www.bls.gov/schedule/2027/home.htm\n预期：2026年1
+ 2月非农就业报告：失业率街市共识4.1%（Trading Economics共
+ 识栏），前值4.0%（2026年11月）。非农新增就业人数（前
+ 值-0.6万）及平均时薪（前值环比+0.2%、同比+3.0%）街市共
+ 识暂无；Nowflation所列非农+2.5万未采用。\n预期来源: Tradi
+ ng Economics共识栏2026-12-31查（https://tradingeconomics.com/united-s
+ tates/unemployment-rate）；交叉核对Finviz、Helious、Nowflation 202
+ 6-12-31\n预期更新于 2026-12-31
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:美国1月非农就业报告
@@ -323,14 +330,20 @@ DESCRIPTION:美东时间: 2026-12-01 10:00 ET\n北京时间: 2026-12-01 23
  预期更新于 2026-12-02
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:美国11月JOLTS职位空缺
+SUMMARY:美国11月JOLTS职位空缺（预期约775万）
 DTSTART;TZID=Asia/Shanghai:20270105T230000
 DTEND;TZID=Asia/Shanghai:20270105T233000
-DTSTAMP:20261229T105100Z
+DTSTAMP:20261231T105500Z
 UID:jolts-20270105@investing
 DESCRIPTION:美东时间: 2027-01-05 10:00 ET\n北京时间: 2027-01-05 23
- :00\n来源: https://www.bls.gov/schedule/2027/home.htm\n预期：暂无
- （临近时更新）
+ :00\n来源: https://www.bls.gov/schedule/2027/home.htm\n预期：2026年1
+ 1月JOLTS职位空缺：街市共识约775万（Trading Economics共识栏
+ 、Helious Forecast均为7.75M），前值773.9万（2026年10月，Heliou
+ s显示7.74M）。Trading Economics自身预测TEForecast为7.3M，Nowflat
+ ion列7.3M，与街市共识不同，未采用。\n预期来源: Trading E
+ conomics共识栏、Helious 2026-12-31查（https://tradingeconomics.com/u
+ nited-states/job-offers \; https://helious.io/calendar/2027-w01）\n预期
+ 更新于 2026-12-31
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:美国12月JOLTS职位空缺
@@ -798,18 +811,23 @@ DESCRIPTION:美东时间: 2026-12-03 10:00 ET\n北京时间: 2026-12-03 23
  6-12-04查\n预期更新于 2026-12-04
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ISM12月制造业PMI
+SUMMARY:ISM12月制造业PMI（预期约55.1）
 DTSTART;TZID=Asia/Shanghai:20270105T230000
 DTEND;TZID=Asia/Shanghai:20270105T233000
-DTSTAMP:20261229T105100Z
+DTSTAMP:20261231T105500Z
 UID:ismm-20270105@investing
 DESCRIPTION:美东时间: 2027-01-05 10:00 ET\n北京时间: 2027-01-05 23
  :00\nISM已公布2027年官方日程。制造业通常为每月第1个工
  作日、服务业第3个工作日，10:00 ET；1月制造业因元旦假
  期调整至1/5，服务业为1/7。冬令时10:00 EST=北京23:00，2027-
  03-14起夏令时10:00 EDT=北京22:00\n来源: https://www.ismworld.org/s
- upply-management-news-and-reports/reports/rob-report-calendar/\n预期：
- 暂无（临近时更新）
+ upply-management-news-and-reports/reports/rob-report-calendar/\n预期：2
+ 026年12月ISM制造业PMI：街市共识约55.1（Trading Economics共识
+ 栏、Helious Forecast均为55.1），前值55.4（2026年11月）。Tradi
+ ng Economics自身预测TEForecast与Nowflation均为55.5，未采用。\n
+ 预期来源: Trading Economics共识栏、Helious 2026-12-31查（https:/
+ /tradingeconomics.com/united-states/business-confidence \; https://helious
+ .io/calendar/2027-w01）\n预期更新于 2026-12-31
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ISM1月制造业PMI
@@ -1527,16 +1545,16 @@ DESCRIPTION:美东时间: 2027-02-17 14:00 ET\n北京时间: 2027-02-18 03
  源: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:(预计) FOMC3月会议纪要
+SUMMARY:FOMC3月会议纪要
 DTSTART;TZID=Asia/Shanghai:20270408T020000
 DTEND;TZID=Asia/Shanghai:20270408T023000
-DTSTAMP:20261229T105100Z
+DTSTAMP:20261231T105500Z
 UID:fomc-min-20270407@investing
 DESCRIPTION:美东时间: 2027-04-07 14:00 ET\n北京时间: 2027-04-08 02
- :00\n预计：按会后三周惯例推算（3/17决议后第三周周三
- ）；美联储官网Upcoming Dates目前仅正式列出至2/17的1月会
- 议纪要\n来源: https://www.federalreserve.gov/monetarypolicy/fomccalen
- dars.htm
+ :00\n美联储官网货币政策页Upcoming Dates已正式列出该发布
+ 日，14:00 ET（https://www.federalreserve.gov/monetarypolicy.htm，2026-
+ 12-31查）\n来源: https://www.federalreserve.gov/monetarypolicy/fomccal
+ endars.htm
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:美股休市（感恩节）
@@ -1589,6 +1607,15 @@ DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 DTSTAMP:20261229T105100Z
 UID:nyse-closed-20270326@investing
+DESCRIPTION:来源: https://www.nyse.com/markets/hours-calendars
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:美股休市（阵亡将士纪念日）
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+DTSTAMP:20261231T105500Z
+UID:nyse-closed-20270531@investing
 DESCRIPTION:来源: https://www.nyse.com/markets/hours-calendars
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1978,10 +2005,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:(预计) 特斯拉财报（盘后）（预期EPS约$0.50/营收约
- $291.3亿）
+ $291.4亿）
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-DTSTAMP:20261229T105100Z
+DTSTAMP:20261231T105500Z
 UID:er-tsla-20270127@investing
 DESCRIPTION:公司尚未确认，日期为第三方财报日历预测，
  可能变动。注意：美东盘后≈北京时间次日早晨\n来源: h
@@ -2012,11 +2039,16 @@ DESCRIPTION:公司尚未确认，日期为第三方财报日历预测，
  间$266.8–326.8亿），EPS约$0.50（29位，区间$0.36–0.88；7日
  前与30日前均为$0.50）；较本日历上一版（12/22查阅：营
  收约$291.1亿）营收上调约0.2亿美元，EPS不变。公司仍未
- 确认财报日。\n预期来源: Yahoo Finance Analysis 2026-12-16查；W
- all Street Horizon 2026-12-16；Yahoo Finance Analysis、Wall Street Horiz
- on 2026-12-19再查；Yahoo Finance Analysis、Wall Street Horizon 2026-12
- -22再查；Yahoo Finance Analysis 2026-12-23再查\n预期更新于 2026-
- 12-23
+ 确认财报日。12/31再核：Yahoo Finance Analysis（2026-12-31查阅
+ ）当前季度一致预期营收约$291.4亿（30位分析师；Yahoo显
+ 示29.14B，原始值29\,135\,453\,040），由此前日历所存约$291.3
+ 亿调整；EPS仍约$0.50。公司仍未确认财报日，Wall Street Hor
+ izon（2026-12-31）仍为UNCONFIRMED、盘后。\n预期来源: Yahoo Fin
+ ance Analysis 2026-12-16查；Wall Street Horizon 2026-12-16；Yahoo Finan
+ ce Analysis、Wall Street Horizon 2026-12-19再查；Yahoo Finance Analysi
+ s、Wall Street Horizon 2026-12-22再查；Yahoo Finance Analysis 2026-12-
+ 23再查；Yahoo Finance Analysis、Wall Street Horizon 2026-12-31再查\n
+ 预期更新于 2026-12-31
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2071,10 +2103,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:(预计) 谷歌Alphabet财报（盘后）（预期EPS约$3.19/营
- 收约$1422.6亿）
+ 收约$1422.7亿）
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-DTSTAMP:20261229T105100Z
+DTSTAMP:20261231T105500Z
 UID:er-googl-20270203@investing
 DESCRIPTION:公司尚未确认，日期为第三方财报日历预测，
  可能变动。注意：美东盘后≈北京时间次日早晨\n来源: h
@@ -2094,17 +2126,23 @@ DESCRIPTION:公司尚未确认，日期为第三方财报日历预测，
  22.6亿（39位分析师，区间$1390.0–1480.6亿），EPS约$3.19（42
  位，区间$2.69–3.48；7日前与30日前均为$3.19）；较本日历
  上一版（12/17查阅：营收约$1422.7亿）营收微降约0.1亿美
- 元，EPS不变。公司仍未确认财报日。\n预期来源: Yahoo Fina
- nce Analysis 2026-12-09查；Yahoo Finance Analysis 2026-12-17再查；Yah
- oo Finance Analysis 2026-12-23再查\n预期更新于 2026-12-23
+ 元，EPS不变。公司仍未确认财报日。12/31再核：Yahoo Financ
+ e Analysis（2026-12-31查阅）当前季度一致预期营收约$1422.7
+ 亿（39位分析师；Yahoo显示142.27B，原始值142\,267\,751\,210）
+ ，由此前日历所存约$1422.6亿调整；EPS仍约$3.19。公司仍
+ 未确认财报日，Wall Street Horizon（2026-12-31）仍为UNCONFIRMED
+ 、盘后。\n预期来源: Yahoo Finance Analysis 2026-12-09查；Yahoo F
+ inance Analysis 2026-12-17再查；Yahoo Finance Analysis 2026-12-23再查
+ ；Yahoo Finance Analysis、Wall Street Horizon 2026-12-31再查\n预期
+ 更新于 2026-12-31
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:(预计) 亚马逊财报（盘后）（预期EPS约$2.39/营收约
- $2449.8亿）
+ $2449.9亿）
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-DTSTAMP:20261229T105100Z
+DTSTAMP:20261231T105500Z
 UID:er-amzn-20270204@investing
 DESCRIPTION:公司尚未确认，日期为第三方财报日历预测，
  可能变动。注意：美东盘后≈北京时间次日早晨\n来源: h
@@ -2114,8 +2152,14 @@ DESCRIPTION:公司尚未确认，日期为第三方财报日历预测，
  8亿（48位分析师，区间$2422.2–2476.1亿），EPS约$2.39（45位
  ，区间$2.13–2.67；7日前为$2.40，30日前为$2.40）。较本日
  历上一版（11/25查阅：营收约$2449.8亿、47位；EPS约$2.40、4
- 3位）EPS略降至$2.39，营收不变。\n预期来源: Yahoo Finance An
- alysis 2026-12-09查\n预期更新于 2026-12-09
+ 3位）EPS略降至$2.39，营收不变。12/31再核：Yahoo Finance Anal
+ ysis（2026-12-31查阅）当前季度一致预期营收约$2449.9亿（48
+ 位分析师；Yahoo显示244.99B，原始值244\,994\,256\,280），由
+ 此前日历所存约$2449.8亿调整；EPS仍约$2.39。公司仍未确
+ 认财报日，Wall Street Horizon（2026-12-31）仍为UNCONFIRMED、盘
+ 后。\n预期来源: Yahoo Finance Analysis 2026-12-09查；Yahoo Finance
+  Analysis、Wall Street Horizon 2026-12-31再查\n预期更新于 2026-12-
+ 31
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
