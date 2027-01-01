@@ -52,6 +52,9 @@ for d,p,g in [((2027,5,27),"4月","一季度GDP修正值")]:
     T("宏观","gdp-%04d%02d%02d"%d+"@investing",f"美国{g}",d,(8,30),BEA,"2027年日期与时间已由BEA官方JSON列出；GDP初值/修正值/终值轮次按BEA惯例标注")
 for d,m,k in [((2027,5,3),"4月","制造业"),((2027,5,5),"4月","服务业")]:
     T("宏观","ism%s-%04d%02d%02d"%(("m" if k=="制造业" else "s"),*d)+"@investing",f"ISM{m}{k}PMI",d,(10,0),ISM,"ISM已公布2027年官方日程。制造业通常为每月第1个工作日、服务业第3个工作日，10:00 ET；1月制造业因元旦假期调整至1/5，服务业为1/7。冬令时10:00 EST=北京23:00，2027-03-14起夏令时10:00 EDT=北京22:00")
+# 2027-06-01（约5个月窗口随日期推移至2027-06-01；ISM官网已列出），2027-01-01补充
+for d,m,k in [((2027,6,1),"5月","制造业")]:
+    T("宏观","ism%s-%04d%02d%02d"%(("m" if k=="制造业" else "s"),*d)+"@investing",f"ISM{m}{k}PMI",d,(10,0),ISM,"ISM已公布2027年官方日程。制造业通常为每月第1个工作日、服务业第3个工作日，10:00 ET；1月制造业因元旦假期调整至1/5，服务业为1/7。冬令时10:00 EST=北京23:00，2027-03-14起夏令时10:00 EDT=北京22:00")
 # FOMC
 for d,nm in [((2026,12,9),"12月"),((2027,1,27),"1月"),((2027,3,17),"3月"),((2027,4,28),"4月")]:
     T("FOMC","fomc-stmt-%04d%02d%02d"%d+"@investing",f"FOMC{nm}利率决议/声明",d,(14,0),FED,"会议为两天，第二天14:00 ET发布声明"+("；附经济预测(SEP)" if nm in("12月","3月") else "")+("。美联储2026-11-12宣布修订后的2027年暂定日程，4/27–28为常规议息会议" if nm=="4月" else ""))
@@ -217,6 +220,30 @@ EXP["nfp-20270108@investing"]=("（预期失业率4.1%；非农及平均时薪�
 for _u in ["jolts-20270105@investing","ismm-20270105@investing","nfp-20270108@investing"]:
  EXP_UPDATED[_u]="2026-12-31"
 
+# 2027-01-01 updates
+_earn_0101={
+"er-amd-20270202@investing":("（预期EPS约$2.94/营收约$170.6亿）","（预期EPS约$2.94/营收约$170.5亿）","营收约$170.5亿（35位分析师；Yahoo显示17.05B，原始值17,054,088,220），EPS仍约$2.94。公司仍未确认，Wall Street Horizon仍为UNCONFIRMED。"),
+"er-tsla-20270127@investing":("（预期EPS约$0.50/营收约$291.4亿）","（预期EPS约$0.50/营收约$291.3亿）","营收约$291.3亿（30位分析师；Yahoo显示29.13B，原始值29,134,046,370），EPS仍约$0.50。公司仍未确认，Wall Street Horizon仍为UNCONFIRMED。"),
+"er-gs-20270119@investing":("（预期EPS约$15.22/营收约$174.2亿）","（预期EPS约$15.17/营收约$173.6亿）","营收约$173.6亿（12位分析师；Yahoo显示17.36B，原始值17,357,667,140），EPS约$15.17（17位分析师）；由此前营收约$174.2亿、EPS约$15.22调整。公司已确认的发布时间不变。"),
+"er-msft-20270127@investing":("（预期EPS约$4.85/营收约$967亿）","（预期EPS约$4.85/营收约$966.4亿）","营收约$966.4亿（39位分析师；Yahoo显示96.64B，原始值96,641,584,920），日历原有旧值约$967亿本次同步；EPS仍约$4.85。公司仍未确认，Wall Street Horizon仍为UNCONFIRMED。"),
+}
+for _u,(_o,_n,_t) in _earn_0101.items():
+ _suf,_txt,_src=EXP[_u]
+ assert _suf==_o,(_u,_suf)
+ EXP[_u]=(_n,_txt+"2027-01-01再核：Yahoo Finance Analysis（2027-01-01查阅）当前季度一致预期"+_t,_src+"；Yahoo Finance Analysis 2027-01-01再查（https://finance.yahoo.com/quote/"+_u.split('-')[1].upper()+"/analysis/）")
+ EXP_UPDATED[_u]="2027-01-01"
+
+EXP["nfp-20270108@investing"]=("（预期非农约+7.0万；失业率4.1%；平均时薪环比+0.3%）","2026年12月非农就业报告：非农新增就业街市共识约+7.0万（Finviz Expected栏、Nowflation Consensus栏均为70K），前值-0.6万（2026年11月）；失业率共识为4.1%（Trading Economics共识栏、Finviz），前值4.0%；平均时薪环比共识为+0.3%（Trading Economics共识栏；其自身预测TEForecast为0.2%，未采用），前值+0.2%。平均时薪同比预期暂无（前值+3.0%）。","Finviz、Nowflation、Trading Economics共识栏 2027-01-01查（https://finviz.com/calendar/economic?dateFrom=2027-01-04 ; https://nowflation.com/calendar ; https://tradingeconomics.com/united-states/unemployment-rate ; https://tradingeconomics.com/united-states/average-hourly-earnings）")
+assert "isms-20270107@investing" not in EXP
+EXP["isms-20270107@investing"]=("（预期约55.3）","2026年12月ISM服务业PMI：街市共识约55.3（Finviz Expected栏、Helious Forecast、Nowflation Consensus栏均为55.3），前值55.8（2026年11月）。","Finviz、Helious、Nowflation 2027-01-01查（https://finviz.com/calendar/economic?dateFrom=2027-01-04 ; https://helious.io/calendar/2027-w01 ; https://nowflation.com/calendar）")
+for _u in ["nfp-20270108@investing","isms-20270107@investing"]:
+ EXP_UPDATED[_u]="2027-01-01"
+
+CLAIMS_EXP+=("2026-12-31已公布（截至12/26当周，08:30 ET，北京12/31 21:30）：初请季调18.8万，较前值上修后的18.2万增加0.6万（前值由18.1万上修0.1万至18.2万），略高于赛前共识约18.5万（本日历所存：Trading Economics共识栏、Finviz、Helious、Nowflation均185K）。四周均值18.625万，较前值未修订的18.45万增加1,750。"
+ "续请（截至12/19当周，投保失业人数）163.7万，较前值下修后的163.8万减少1,000（前值由165.2万下修1.4万至163.8万），低于此前记录的续请预期约165.8万（Nowflation共识，与Trading Economics自身预测TEForecast相同）；投保失业率1.1%，与前周未修订值持平。续请四周均值164.825万，较前值下修后的166.7万减少1.875万（前值均值由167.2万下修5,000至166.7万）。"
+ "下一期2027-01-07（周四）08:30 ET（北京2027-01-07 21:30）公布（覆盖截至2027-01-02当周）：初请街市共识约18.5万（Trading Economics共识栏185K，前值188K）；Trading Economics自身预测TEForecast为193.0K，Nowflation亦列193K，未采用；Finviz与Helious预期栏为空。"
+ "续请（截至2026-12-26当周）街市共识暂无（前值163.7万）；Trading Economics自身预测TEForecast为1702.0K，Nowflation亦列1,702，未作为街市共识。来源：DOL官网新闻稿（USDL 26-1902-NAT，https://www.dol.gov/ui/data.pdf）、Trading Economics、Finviz、Helious、Nowflation 2027-01-01查。")
+
 def addexp(uid,title,desc,cat):
     if uid in EXP:
         suf,txt,src=EXP[uid]
@@ -229,15 +256,16 @@ cal=Calendar(); cal.add("prodid","-//Investing//sherlock//CN"); cal.add("version
 cal.add("x-wr-calname","Investing"); cal.add("x-wr-timezone","Asia/Shanghai")
 stamp=datetime(2026,12,29,10,51,tzinfo=ZoneInfo("UTC"))
 UPDATED_20261231={"nyse-closed-20270531@investing","fomc-min-20270407@investing","er-tsla-20270127@investing","er-googl-20270203@investing","er-amzn-20270204@investing","jolts-20270105@investing","ismm-20270105@investing","nfp-20270108@investing"}
+UPDATED_20270101={'nfp-20270108@investing', 'claims-weekly-est@investing', 'isms-20270107@investing', 'er-msft-20270127@investing', 'er-tsla-20270127@investing', 'er-amd-20270202@investing', 'er-gs-20270119@investing', 'ismm-20270601@investing'}
 def mk(uid,title,s,e,desc,allday):
-    x=Event(); x.add("uid",uid); x.add("dtstamp",datetime(2026,12,31,10,55,tzinfo=ZoneInfo("UTC")) if uid in UPDATED_20261231 else stamp); x.add("summary",title); x.add("dtstart",s); x.add("dtend",e); x.add("description",desc)
+    x=Event(); x.add("uid",uid); x.add("dtstamp",datetime(2027,1,1,10,50,tzinfo=ZoneInfo("UTC")) if uid in UPDATED_20270101 else (datetime(2026,12,31,10,55,tzinfo=ZoneInfo("UTC")) if uid in UPDATED_20261231 else stamp)); x.add("summary",title); x.add("dtstart",s); x.add("dtend",e); x.add("description",desc)
     if allday: x.add("transp","TRANSPARENT")
     return x
 for c,u,t,s,e,d,a in ev:
     t,d=addexp(u,t,d,c); cal.add_component(mk(u,t,s,e,d,a))
 # jobless claims
 cn="美国劳工部(DOL)每周四08:30 ET发布；节假日可能调整"
-x=mk("claims-weekly-est@investing","美国初请失业金人数",datetime(2026,11,5,21,30,tzinfo=SH),datetime(2026,11,5,22,0,tzinfo=SH),"美东时间: 每周四 08:30 ET（冬令时=北京21:30）\n"+cn+"\n感恩节周已改为周三11/25发布；12/3当周改为单独事件；12/10已公布实际值；12/17已公布实际值；平安夜周（联邦部门按行政令12/24关闭）已提前至周三12/23发布并另建单独事件（12/23已公布实际值）；12/31照常周四发布\n来源: "+DOL+"\n预期："+CLAIMS_EXP+"\n预期更新于 2026-12-29",False)
+x=mk("claims-weekly-est@investing","美国初请失业金人数",datetime(2026,11,5,21,30,tzinfo=SH),datetime(2026,11,5,22,0,tzinfo=SH),"美东时间: 每周四 08:30 ET（冬令时=北京21:30）\n"+cn+"\n感恩节周已改为周三11/25发布；12/3当周改为单独事件；12/10已公布实际值；12/17已公布实际值；平安夜周（联邦部门按行政令12/24关闭）已提前至周三12/23发布并另建单独事件（12/23已公布实际值）；12/31照常周四发布（12/31已公布实际值）\n来源: "+DOL+"\n预期："+CLAIMS_EXP+"\n预期更新于 2027-01-01",False)
 x.add("rrule",{"freq":"weekly","byday":"TH","until":datetime(2027,3,11,13,30,tzinfo=ZoneInfo("UTC"))}); x.add("exdate",datetime(2026,11,26,21,30,tzinfo=SH)); x.add("exdate",datetime(2026,12,3,21,30,tzinfo=SH)); x.add("exdate",datetime(2026,12,24,21,30,tzinfo=SH)); cal.add_component(x)
 x=mk("claims-weekly-edt@investing","美国初请失业金人数",datetime(2027,3,18,20,30,tzinfo=SH),datetime(2027,3,18,21,0,tzinfo=SH),"美东时间: 每周四 08:30 ET（夏令时=北京20:30）\n"+cn+"\n来源: "+DOL,False)
 x.add("rrule",{"freq":"weekly","byday":"TH","until":datetime(2027,5,27,12,30,tzinfo=ZoneInfo("UTC"))}); cal.add_component(x)
