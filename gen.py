@@ -55,6 +55,9 @@ for d,m,k in [((2027,5,3),"4月","制造业"),((2027,5,5),"4月","服务业")]:
 # 2027-06-01（约5个月窗口随日期推移至2027-06-01；ISM官网已列出），2027-01-01补充
 for d,m,k in [((2027,6,1),"5月","制造业")]:
     T("宏观","ism%s-%04d%02d%02d"%(("m" if k=="制造业" else "s"),*d)+"@investing",f"ISM{m}{k}PMI",d,(10,0),ISM,"ISM已公布2027年官方日程。制造业通常为每月第1个工作日、服务业第3个工作日，10:00 ET；1月制造业因元旦假期调整至1/5，服务业为1/7。冬令时10:00 EST=北京23:00，2027-03-14起夏令时10:00 EDT=北京22:00")
+# 2027-06-02（约5个月窗口随日期推移至2027-06-02；BLS官网及ICS已列出），2027-01-02补充
+T("宏观","jolts-20270602@investing","美国4月JOLTS职位空缺",(2027,6,2),(10,0),BLS27)
+
 # FOMC
 for d,nm in [((2026,12,9),"12月"),((2027,1,27),"1月"),((2027,3,17),"3月"),((2027,4,28),"4月")]:
     T("FOMC","fomc-stmt-%04d%02d%02d"%d+"@investing",f"FOMC{nm}利率决议/声明",d,(14,0),FED,"会议为两天，第二天14:00 ET发布声明"+("；附经济预测(SEP)" if nm in("12月","3月") else "")+("。美联储2026-11-12宣布修订后的2027年暂定日程，4/27–28为常规议息会议" if nm=="4月" else ""))
@@ -244,6 +247,15 @@ CLAIMS_EXP+=("2026-12-31已公布（截至12/26当周，08:30 ET，北京12/31 2
  "下一期2027-01-07（周四）08:30 ET（北京2027-01-07 21:30）公布（覆盖截至2027-01-02当周）：初请街市共识约18.5万（Trading Economics共识栏185K，前值188K）；Trading Economics自身预测TEForecast为193.0K，Nowflation亦列193K，未采用；Finviz与Helious预期栏为空。"
  "续请（截至2026-12-26当周）街市共识暂无（前值163.7万）；Trading Economics自身预测TEForecast为1702.0K，Nowflation亦列1,702，未作为街市共识。来源：DOL官网新闻稿（USDL 26-1902-NAT，https://www.dol.gov/ui/data.pdf）、Trading Economics、Finviz、Helious、Nowflation 2027-01-01查。")
 
+# 2027-01-02 updates
+_u="er-tsm-20270114@investing"
+_suf,_txt,_src=EXP[_u]
+assert _suf=="（预期EPS约$5.16；营收约1.71万亿新台币）",_suf
+EXP[_u]=("（预期EPS约$5.17；营收约1.71万亿新台币）",
+ _txt+"2027-01-02再核：Yahoo Finance Analysis（2027-01-02查阅）当前季度一致预期EPS约$5.17（7位分析师，美元口径；此前约$5.16），营收仍约1.71万亿新台币（25位分析师；原始值1,710,430,617,840）。公司已确认的发布时间不变。",
+ _src+"；Yahoo Finance Analysis 2027-01-02再查（https://finance.yahoo.com/quote/TSM/analysis/）")
+EXP_UPDATED[_u]="2027-01-02"
+
 def addexp(uid,title,desc,cat):
     if uid in EXP:
         suf,txt,src=EXP[uid]
@@ -257,8 +269,9 @@ cal.add("x-wr-calname","Investing"); cal.add("x-wr-timezone","Asia/Shanghai")
 stamp=datetime(2026,12,29,10,51,tzinfo=ZoneInfo("UTC"))
 UPDATED_20261231={"nyse-closed-20270531@investing","fomc-min-20270407@investing","er-tsla-20270127@investing","er-googl-20270203@investing","er-amzn-20270204@investing","jolts-20270105@investing","ismm-20270105@investing","nfp-20270108@investing"}
 UPDATED_20270101={'nfp-20270108@investing', 'claims-weekly-est@investing', 'isms-20270107@investing', 'er-msft-20270127@investing', 'er-tsla-20270127@investing', 'er-amd-20270202@investing', 'er-gs-20270119@investing', 'ismm-20270601@investing'}
+UPDATED_20270102={'er-tsm-20270114@investing', 'jolts-20270602@investing'}
 def mk(uid,title,s,e,desc,allday):
-    x=Event(); x.add("uid",uid); x.add("dtstamp",datetime(2027,1,1,10,50,tzinfo=ZoneInfo("UTC")) if uid in UPDATED_20270101 else (datetime(2026,12,31,10,55,tzinfo=ZoneInfo("UTC")) if uid in UPDATED_20261231 else stamp)); x.add("summary",title); x.add("dtstart",s); x.add("dtend",e); x.add("description",desc)
+    x=Event(); x.add("uid",uid); x.add("dtstamp",datetime(2027,1,2,10,50,tzinfo=ZoneInfo("UTC")) if uid in UPDATED_20270102 else (datetime(2027,1,1,10,50,tzinfo=ZoneInfo("UTC")) if uid in UPDATED_20270101 else (datetime(2026,12,31,10,55,tzinfo=ZoneInfo("UTC")) if uid in UPDATED_20261231 else stamp))); x.add("summary",title); x.add("dtstart",s); x.add("dtend",e); x.add("description",desc)
     if allday: x.add("transp","TRANSPARENT")
     return x
 for c,u,t,s,e,d,a in ev:

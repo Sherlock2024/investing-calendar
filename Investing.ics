@@ -1051,6 +1051,16 @@ DESCRIPTION:美东时间: 2027-06-01 10:00 ET\n北京时间: 2027-06-01 22
  暂无（临近时更新）
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:美国4月JOLTS职位空缺
+DTSTART;TZID=Asia/Shanghai:20270602T220000
+DTEND;TZID=Asia/Shanghai:20270602T223000
+DTSTAMP:20270102T105000Z
+UID:jolts-20270602@investing
+DESCRIPTION:美东时间: 2027-06-02 10:00 ET\n北京时间: 2027-06-02 22
+ :00\n来源: https://www.bls.gov/schedule/2027/home.htm\n预期：暂无
+ （临近时更新）
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:FOMC12月利率决议/声明（已公布：加息25bp至4.00%–4.
  25%，12-0；赛前押注加息25bp约94.9%）
 DTSTART;TZID=Asia/Shanghai:20261210T030000
@@ -2202,11 +2212,11 @@ DESCRIPTION:公司尚未确认，日期为第三方财报日历预测，
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:台积电财报 2026Q4（美股盘前）（预期EPS约$5.16；营
+SUMMARY:台积电财报 2026Q4（美股盘前）（预期EPS约$5.17；营
  收约1.71万亿新台币）
 DTSTART;TZID=Asia/Shanghai:20270114T140000
 DTEND;TZID=Asia/Shanghai:20270114T153000
-DTSTAMP:20261229T105100Z
+DTSTAMP:20270102T105000Z
 UID:er-tsm-20270114@investing
 DESCRIPTION:美东时间: 2027-01-14 01:00 ET\n北京时间: 2027-01-14 14
  :00\n公司已确认（台积电投资者关系官网2026年第四季业
@@ -2232,10 +2242,15 @@ DESCRIPTION:美东时间: 2027-01-14 01:00 ET\n北京时间: 2027-01-14 14
  ”。本日历据此由“(预计)”改为公司确认的1/14（北京14
  :00，美股盘前）。一致预期沿用（Yahoo Finance，11/25查阅
  ）EPS约$5.16、营收约1.71万亿新台币；12/24查阅Yahoo当前季
- 度一致预期仍为EPS $5.16、营收1.71万亿新台币，不变。\n
- 预期来源: Yahoo Finance Analysis 2026-11-25查；公司指引见Sharpe
- IQ引述；台积电投资者关系官网、Yahoo Finance Analysis 2026-12
- -24再查\n预期更新于 2026-12-24
+ 度一致预期仍为EPS $5.16、营收1.71万亿新台币，不变。2027
+ -01-02再核：Yahoo Finance Analysis（2027-01-02查阅）当前季度一
+ 致预期EPS约$5.17（7位分析师，美元口径；此前约$5.16），
+ 营收仍约1.71万亿新台币（25位分析师；原始值1\,710\,430\,6
+ 17\,840）。公司已确认的发布时间不变。\n预期来源: Yahoo 
+ Finance Analysis 2026-11-25查；公司指引见SharpeIQ引述；台积电
+ 投资者关系官网、Yahoo Finance Analysis 2026-12-24再查；Yahoo Fi
+ nance Analysis 2027-01-02再查（https://finance.yahoo.com/quote/TSM/anal
+ ysis/）\n预期更新于 2027-01-02
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:奈飞财报 Q4 2026（盘后）（预期EPS约$0.68/营收约$134
